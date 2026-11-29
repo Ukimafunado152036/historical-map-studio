@@ -3573,7 +3573,7 @@
         "kind": "primary",
         "name": "",
         "visible": true,
-        "widthScale": 1,
+        "widthScale": 1.25,
         "bridge": true,
         "tunnel": false,
         "notes": "",
@@ -3597,14 +3597,57 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-258b0c00-6c26-4026-a9cf-ea4da3e456e2",
+      "properties": {
+        "kind": "primary",
+        "name": "",
+        "visible": true,
+        "widthScale": 1.25,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "primary"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.85871954683836,
+            32.02692582416978
+          ],
+          [
+            120.85517376088296,
+            32.043966129956544
+          ],
+          [
+            120.85477567322579,
+            32.04512605715169
+          ],
+          [
+            120.85373069312459,
+            32.047213889061425
+          ],
+          [
+            120.8511928843115,
+            32.052043135929324
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-11-29T06:36:07.263Z",
+  "updatedAt": "2026-11-29T06:37:20.888Z",
   "view": {
     "center": [
-      120.85879814139685,
-      32.02596873580474
+      120.8608158157258,
+      32.02647958617716
     ],
-    "zoom": 16.586495749935143
+    "zoom": 15.019070927767535
   }
 }
