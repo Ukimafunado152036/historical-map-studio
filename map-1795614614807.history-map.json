@@ -2673,16 +2673,17 @@
       "id": "map-9af7031a-b5cc-44e0-9421-df8add3425c2",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "阜昌街",
         "visible": true,
         "widthScale": 1.25,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "tertiary",
+          "name": "阜昌街"
         },
-        "cornerRadius": 30,
+        "cornerRadius": 300,
         "presetId": ""
       },
       "geometry": {
@@ -2712,7 +2713,7 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T10:28:59.980Z",
+  "updatedAt": "2026-11-29T10:29:26.631Z",
   "view": {
     "center": [
       114.2893669650307,
