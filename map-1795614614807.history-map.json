@@ -4343,14 +4343,39 @@
           30.55004895383631
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-6de02466-073e-4020-a52c-a0c236574a91",
+      "properties": {
+        "kind": "station",
+        "name": "礄口車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "礄口車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.24816646441082,
+          30.574586186464188
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-06T15:32:03.265Z",
+  "updatedAt": "2026-12-06T15:35:43.044Z",
   "view": {
     "center": [
-      114.28832354443011,
-      30.550030816802575
+      114.24972512441468,
+      30.572525787738954
     ],
-    "zoom": 19.196876046676522
+    "zoom": 15.446687736667764
   }
 }
