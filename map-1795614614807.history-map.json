@@ -4418,14 +4418,39 @@
           30.59670306447491
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-eb609825-26c7-42f3-9545-f7c76d22ea9b",
+      "properties": {
+        "kind": "station",
+        "name": "江岸車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "江岸車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.31252704681953,
+          30.619461606929207
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-06T15:37:47.771Z",
+  "updatedAt": "2026-12-06T15:38:40.370Z",
   "view": {
     "center": [
-      114.29072968689638,
-      30.59580271922819
+      114.31027195670276,
+      30.61910875886805
     ],
-    "zoom": 15.802186700346535
+    "zoom": 15.650774512278394
   }
 }
