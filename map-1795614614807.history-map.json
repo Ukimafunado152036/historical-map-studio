@@ -4318,14 +4318,39 @@
           30.55685279403886
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-028ebbbf-c18d-4134-addb-18fd6796df1d",
+      "properties": {
+        "kind": "city_gate",
+        "name": "漢陽門",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "historic": "city_gate",
+          "name": "漢陽門"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.28822409187228,
+          30.55004895383631
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-06T15:29:39.691Z",
+  "updatedAt": "2026-12-06T15:32:03.265Z",
   "view": {
     "center": [
-      114.3004961339675,
-      30.556820399774963
+      114.28832354443011,
+      30.550030816802575
     ],
-    "zoom": 17.2285176017905
+    "zoom": 19.196876046676522
   }
 }
