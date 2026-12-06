@@ -3147,14 +3147,15 @@
       "id": "map-df9d743d-187c-4e36-b591-48e3ee72260c",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "蘭陵街",
         "visible": true,
         "widthScale": 1.25,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "tertiary",
+          "name": "蘭陵街"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -3194,12 +3195,12 @@
       }
     }
   ],
-  "updatedAt": "2026-12-06T14:58:26.896Z",
+  "updatedAt": "2026-12-06T14:58:48.328Z",
   "view": {
     "center": [
-      114.2936175615855,
-      30.543446931177527
+      114.29122669327148,
+      30.53610538161685
     ],
-    "zoom": 13.324858584815553
+    "zoom": 15.275658833854072
   }
 }
