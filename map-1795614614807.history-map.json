@@ -4368,14 +4368,39 @@
           30.574586186464188
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-f148c57f-bbb2-42cd-90a4-8ce4f522ce56",
+      "properties": {
+        "kind": "station",
+        "name": "循禮門車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "循禮門車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.28143964000833,
+          30.587846283501065
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-06T15:35:43.044Z",
+  "updatedAt": "2026-12-06T15:36:50.727Z",
   "view": {
     "center": [
-      114.24972512441468,
-      30.572525787738954
+      114.28019262972975,
+      30.586955611860787
     ],
-    "zoom": 15.446687736667764
+    "zoom": 16.97836781319679
   }
 }
