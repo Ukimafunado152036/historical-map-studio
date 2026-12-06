@@ -4243,14 +4243,39 @@
           30.529569016953516
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-accc7ffb-7bcc-4bfa-b5d4-130b2cd62cf9",
+      "properties": {
+        "kind": "city_gate",
+        "name": "賓陽門 (大東門)",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "historic": "city_gate",
+          "name": "賓陽門 (大東門)"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3123173739574,
+          30.542700819871328
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-06T15:27:56.660Z",
+  "updatedAt": "2026-12-06T15:28:32.175Z",
   "view": {
     "center": [
-      114.3080803054595,
-      30.529881146891555
+      114.31181219645669,
+      30.542884433322797
     ],
-    "zoom": 18.270844722419977
+    "zoom": 17.21095940594296
   }
 }
