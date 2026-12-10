@@ -4864,14 +4864,15 @@
       "id": "map-be52a1a4-4025-4e20-86db-b3a722cc7d3b",
       "properties": {
         "kind": "secondary",
-        "name": "",
+        "name": "球場正街",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "secondary"
+          "highway": "secondary",
+          "name": "球場正街"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -4907,7 +4908,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T14:17:16.112Z",
+  "updatedAt": "2026-12-10T14:17:43.564Z",
   "view": {
     "center": [
       114.29183212229668,
