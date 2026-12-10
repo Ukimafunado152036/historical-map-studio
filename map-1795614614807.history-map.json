@@ -5183,14 +5183,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-09347d8b-47c5-4e5b-bc9c-4da023927829",
+      "properties": {
+        "kind": "tertiary",
+        "name": "怡和街",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "怡和街"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.28990808146102,
+            30.5825747895382
+          ],
+          [
+            114.29273020339144,
+            30.58027146512802
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-10T15:44:31.518Z",
+  "updatedAt": "2026-12-10T15:45:43.235Z",
   "view": {
     "center": [
-      114.2942556775165,
-      30.583396993995322
+      114.2923056880278,
+      30.581738644518467
     ],
-    "zoom": 17.461109194536398
+    "zoom": 16.098399501923048
   }
 }
