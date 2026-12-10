@@ -5055,14 +5055,78 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-f2050d32-5b96-49f5-9f8f-2ceb911a9531",
+      "properties": {
+        "kind": "tertiary",
+        "name": "天津街",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "天津街"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.28981067111772,
+            30.588842387033182
+          ],
+          [
+            114.29234696426175,
+            30.58709215906245
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-e60e1c36-cfc8-4811-9823-67c1e39a2b65",
+      "properties": {
+        "kind": "tertiary",
+        "name": "寶順街",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "寶順街"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.29234696426175,
+            30.58709215906245
+          ],
+          [
+            114.29514992726217,
+            30.584621823495155
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-10T14:30:08.547Z",
+  "updatedAt": "2026-12-10T14:32:46.816Z",
   "view": {
     "center": [
-      114.29107941378663,
-      30.58568548872853
+      114.29219495397422,
+      30.586357955569056
     ],
-    "zoom": 15.189926373514146
+    "zoom": 16.063283110228262
   }
 }
