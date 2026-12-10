@@ -5253,14 +5253,15 @@
       "id": "map-96364dbe-df25-493e-bda8-d3934e09c4fa",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "洞庭街",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "tertiary",
+          "name": "洞庭街"
         },
         "cornerRadius": 30,
         "presetId": ""
@@ -5278,14 +5279,45 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-cf405c92-7f71-4955-9b99-e10e42744614",
+      "properties": {
+        "kind": "tertiary",
+        "name": "",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.28755943417957,
+            30.582070600789066
+          ],
+          [
+            114.2915604489483,
+            30.58852715686173
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-10T15:48:02.483Z",
+  "updatedAt": "2026-12-10T15:49:59.085Z",
   "view": {
     "center": [
-      114.29370705090105,
-      30.5857816082398
+      114.29150141980358,
+      30.58837759521107
     ],
-    "zoom": 20
+    "zoom": 19.679617428016304
   }
 }
