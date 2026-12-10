@@ -5727,14 +5727,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-e0190e24-ca18-4567-98cd-49cc410bc35d",
+      "properties": {
+        "kind": "tertiary",
+        "name": "華商街",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "華商街"
+        },
+        "cornerRadius": 300,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.28414712615069,
+            30.584810440309113
+          ],
+          [
+            114.28791836323887,
+            30.588314745986153
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-10T16:09:24.007Z",
+  "updatedAt": "2026-12-10T16:10:15.852Z",
   "view": {
     "center": [
-      114.28307345672624,
-      30.585729381438867
+      114.28172574126461,
+      30.588032947709678
     ],
-    "zoom": 18.11943253435164
+    "zoom": 14.770806201004648
   }
 }
