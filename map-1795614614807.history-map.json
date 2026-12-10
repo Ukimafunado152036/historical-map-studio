@@ -5317,14 +5317,15 @@
       "id": "map-d5e2c3f4-6233-4913-ba5e-f78dc6d87c8e",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "三教街",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "tertiary",
+          "name": "三教街"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -5356,12 +5357,12 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T15:51:37.979Z",
+  "updatedAt": "2026-12-10T15:51:59.844Z",
   "view": {
     "center": [
-      114.29481823578703,
-      30.58923293391817
+      114.29393767493048,
+      30.588937825055808
     ],
-    "zoom": 17.309697006468266
+    "zoom": 16.115957697770543
   }
 }
