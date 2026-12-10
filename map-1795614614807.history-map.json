@@ -5119,14 +5119,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-0105c4d5-fd44-4713-908d-fb803557358d",
+      "properties": {
+        "kind": "tertiary",
+        "name": "北京街",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "北京街"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.2892699935191,
+            30.588400481907584
+          ],
+          [
+            114.2917665541753,
+            30.585961265318502
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-10T14:32:46.816Z",
+  "updatedAt": "2026-12-10T14:33:21.424Z",
   "view": {
     "center": [
-      114.29219495397422,
-      30.586357955569056
+      114.29014583101002,
+      30.586912875800238
     ],
-    "zoom": 16.063283110228262
+    "zoom": 16.38366568221189
   }
 }
