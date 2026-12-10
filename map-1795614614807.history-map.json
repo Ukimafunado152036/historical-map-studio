@@ -5215,14 +5215,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-cc70d2cc-49b2-48c8-97e1-0b60b3aaf02e",
+      "properties": {
+        "kind": "tertiary",
+        "name": "鄱陽街",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "鄱陽街"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.28897810703364,
+            30.58093210637142
+          ],
+          [
+            114.29270805238133,
+            30.587653113714836
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-10T15:45:43.235Z",
+  "updatedAt": "2026-12-10T15:47:27.620Z",
   "view": {
     "center": [
-      114.2923056880278,
-      30.581738644518467
+      114.29161716524823,
+      30.584576274351505
     ],
-    "zoom": 16.098399501923048
+    "zoom": 15.49275074965045
   }
 }
