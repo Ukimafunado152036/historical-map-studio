@@ -5595,14 +5595,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-d6880e32-c76f-4e90-a425-55dc44243747",
+      "properties": {
+        "kind": "tertiary",
+        "name": "保成路",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "保成路"
+        },
+        "cornerRadius": 300,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.28188562836493,
+            30.588114927846576
+          ],
+          [
+            114.28691002922534,
+            30.584106617896623
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-10T16:02:19.163Z",
+  "updatedAt": "2026-12-10T16:05:17.916Z",
   "view": {
     "center": [
-      114.2795228027046,
-      30.57665784398769
+      114.28473204893021,
+      30.585209412144792
     ],
-    "zoom": 13.978628868968968
+    "zoom": 15.929429118007421
   }
 }
