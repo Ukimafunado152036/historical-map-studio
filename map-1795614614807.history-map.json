@@ -5151,14 +5151,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-459a885f-76fa-4e2e-a913-e743ab49cf34",
+      "properties": {
+        "kind": "tertiary",
+        "name": "華昌街",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "華昌街"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.2914368482709,
+            30.585279550789295
+          ],
+          [
+            114.29422823644484,
+            30.5829657044995
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-10T14:33:21.424Z",
+  "updatedAt": "2026-12-10T15:44:31.518Z",
   "view": {
     "center": [
-      114.29014583101002,
-      30.586912875800238
+      114.2942556775165,
+      30.583396993995322
     ],
-    "zoom": 16.38366568221189
+    "zoom": 17.461109194536398
   }
 }
