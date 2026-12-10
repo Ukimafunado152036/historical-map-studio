@@ -4812,14 +4812,15 @@
       "id": "map-207e1707-cda0-4566-a9cd-679f27514eb5",
       "properties": {
         "kind": "secondary",
-        "name": "",
+        "name": "大智路",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "secondary"
+          "highway": "secondary",
+          "name": "大智路"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -4852,6 +4853,37 @@
             30.59419627163551
           ],
           [
+            114.28890538080134,
+            30.59441048700576
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-be52a1a4-4025-4e20-86db-b3a722cc7d3b",
+      "properties": {
+        "kind": "secondary",
+        "name": "",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "secondary"
+        },
+        "cornerRadius": 300,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.28890538080134,
+            30.59441048700576
+          ],
+          [
             114.28761294055755,
             30.597932728044483
           ],
@@ -4875,12 +4907,12 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T14:16:11.604Z",
+  "updatedAt": "2026-12-10T14:17:16.112Z",
   "view": {
     "center": [
-      114.29266594654177,
-      30.59550672866696
+      114.29183212229668,
+      30.593730664365737
     ],
-    "zoom": 14.195938793698753
+    "zoom": 14.551437757377524
   }
 }
