@@ -5627,14 +5627,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-eec2b541-2ada-4549-83a1-27d46a0f7897",
+      "properties": {
+        "kind": "tertiary",
+        "name": "會通路",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "會通路"
+        },
+        "cornerRadius": 300,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.28361175016255,
+            30.58958120678936
+          ],
+          [
+            114.28728020214396,
+            30.586659232849883
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-10T16:05:17.916Z",
+  "updatedAt": "2026-12-10T16:06:46.614Z",
   "view": {
     "center": [
-      114.28473204893021,
-      30.585209412144792
+      114.2872359643361,
+      30.586682278474726
     ],
-    "zoom": 15.929429118007421
+    "zoom": 18.957672879370424
   }
 }
