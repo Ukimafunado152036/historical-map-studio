@@ -9691,14 +9691,39 @@
           30.574375558761176
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-560af742-67e0-47d8-81e2-942e0a8ab6b9",
+      "properties": {
+        "kind": "place",
+        "name": "保壽橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "保壽橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2736646219065,
+          30.57499685552483
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T16:37:43.119Z",
+  "updatedAt": "2026-12-11T16:42:21.750Z",
   "view": {
     "center": [
-      114.27145604679731,
-      30.573631475995313
+      114.27338769456503,
+      30.574020079291913
     ],
-    "zoom": 15.08807317894988
+    "zoom": 16.264254291800153
   }
 }
