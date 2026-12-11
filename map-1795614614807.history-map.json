@@ -9053,14 +9053,64 @@
           30.57806873593198
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-79415c1b-9e52-4f91-bab2-cb365e088fc5",
+      "properties": {
+        "kind": "station",
+        "name": "余家頭車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "余家頭車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.34400702816964,
+          30.61722040466421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-36b015f1-f28a-4fcf-8f1f-ece429ae8617",
+      "properties": {
+        "kind": "station",
+        "name": "丹水池車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "丹水池車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.33813227791182,
+          30.655762950421888
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T09:09:30.625Z",
+  "updatedAt": "2026-12-11T09:11:37.373Z",
   "view": {
     "center": [
-      114.23065261449642,
-      30.57900043536972
+      114.33797000839616,
+      30.655462268345858
     ],
-    "zoom": 15.769937935228164
+    "zoom": 17.70380834236305
   }
 }
