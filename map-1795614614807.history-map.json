@@ -6925,14 +6925,39 @@
           30.543851528222163
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-62d8a6d6-beb8-4765-8f20-f35d329737f6",
+      "properties": {
+        "kind": "place",
+        "name": "長春觀",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "長春觀"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.31575634509028,
+          30.5427003969952
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T07:34:45.531Z",
+  "updatedAt": "2026-12-11T07:35:51.664Z",
   "view": {
     "center": [
-      114.30757288289738,
-      30.545949255910827
+      114.31666360194095,
+      30.54252594783638
     ],
-    "zoom": 15.312833744446838
+    "zoom": 16.22130687285578
   }
 }
