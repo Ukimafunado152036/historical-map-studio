@@ -7000,14 +7000,89 @@
           30.54922435466871
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-a9674b5a-769e-41a5-8e17-15f3ad9954c2",
+      "properties": {
+        "kind": "place",
+        "name": "螃蟹岬",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "螃蟹岬"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30770117130504,
+          30.555560000309924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-609655a8-c2c9-4e1c-ba69-63823faf4882",
+      "properties": {
+        "kind": "place",
+        "name": "鳳凰山",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "鳳凰山"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.29860793711225,
+          30.556406398476597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-ec2f4ba8-ec62-4004-9dc2-74995a1a3717",
+      "properties": {
+        "kind": "place",
+        "name": "筷子湖",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "筷子湖"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.29257473262078,
+          30.55515708888538
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T07:37:48.182Z",
+  "updatedAt": "2026-12-11T07:39:26.861Z",
   "view": {
     "center": [
-      114.30534505089327,
-      30.54768531832255
+      114.29448814241118,
+      30.555416015028214
     ],
-    "zoom": 15.347950136141842
+    "zoom": 15.650774512278174
   }
 }
