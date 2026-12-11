@@ -6775,14 +6775,39 @@
           30.526010003054054
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-e19aa581-b5a0-46b7-9d57-98caa6c14c3e",
+      "properties": {
+        "kind": "place",
+        "name": "分金爐",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "分金爐"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30969246389566,
+          30.61234765610122
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T07:27:10.508Z",
+  "updatedAt": "2026-12-11T07:29:08.091Z",
   "view": {
     "center": [
-      114.30678137752648,
-      30.5262760043787
+      114.30684335110163,
+      30.610517580798685
     ],
-    "zoom": 14.735689809309793
+    "zoom": 15.626604741871313
   }
 }
