@@ -5904,14 +5904,15 @@
       "id": "map-4dd06a37-ee9f-40b6-9cbc-a6a2cc985461",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "一元路",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "tertiary",
+          "name": "一元路"
         },
         "cornerRadius": 30,
         "presetId": ""
@@ -5933,14 +5934,78 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-6abbdcc1-fefa-457b-b1a7-d822ec1b0753",
+      "properties": {
+        "kind": "tertiary",
+        "name": "二曜路",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "二曜路"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.29706242949158,
+            30.59825859979253
+          ],
+          [
+            114.30099679796291,
+            30.59646494512438
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-102d3465-9ab1-4150-bf5d-9337a962ce6d",
+      "properties": {
+        "kind": "tertiary",
+        "name": "三陽路",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "三陽路"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.2981665739755,
+            30.600093078678512
+          ],
+          [
+            114.30212227893935,
+            30.598339032511475
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T06:52:48.990Z",
+  "updatedAt": "2026-12-11T06:54:14.540Z",
   "view": {
     "center": [
-      114.29980113620832,
-      30.59438775205632
+      114.3017316175999,
+      30.59868779890745
     ],
-    "zoom": 20
+    "zoom": 17.32725520231579
   }
 }
