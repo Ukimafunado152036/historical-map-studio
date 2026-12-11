@@ -9003,14 +9003,64 @@
           30.613033542652175
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-75ea542e-db2e-4cad-a7d6-8f3302457698",
+      "properties": {
+        "kind": "station",
+        "name": "雙墩車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "雙墩車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2231146711676,
+          30.587223235768704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-ce04282d-fd8b-4e44-8c67-e136150a68f1",
+      "properties": {
+        "kind": "station",
+        "name": "宗関車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "宗関車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.23164672641991,
+          30.57806873593198
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T09:07:37.092Z",
+  "updatedAt": "2026-12-11T09:09:30.625Z",
   "view": {
     "center": [
-      114.15920104465863,
-      30.61140682072063
+      114.23065261449642,
+      30.57900043536972
     ],
-    "zoom": 14.861464806819185
+    "zoom": 15.769937935228164
   }
 }
