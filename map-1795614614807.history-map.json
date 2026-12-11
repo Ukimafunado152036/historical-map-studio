@@ -6875,14 +6875,64 @@
           30.54310331298359
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-1608ba17-2e1a-4b9e-a1b5-04d03e639cdc",
+      "properties": {
+        "kind": "place",
+        "name": "武泰閘",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "武泰閘"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30062605264447,
+          30.5230406349052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-ce6b3f9c-f410-4620-b8df-96c8722a0fb5",
+      "properties": {
+        "kind": "place",
+        "name": "抱冰堂",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "抱冰堂"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30667459901241,
+          30.543851528222163
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T07:33:18.717Z",
+  "updatedAt": "2026-12-11T07:34:45.531Z",
   "view": {
     "center": [
-      114.30016129817204,
-      30.544950344260457
+      114.30757288289738,
+      30.545949255910827
     ],
-    "zoom": 15.731953916956304
+    "zoom": 15.312833744446838
   }
 }
