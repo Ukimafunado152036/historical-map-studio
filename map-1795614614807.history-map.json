@@ -8522,14 +8522,39 @@
           30.529191458118362
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-b894dbbc-1418-4546-8cbe-081dbd16c06d",
+      "properties": {
+        "kind": "place",
+        "name": "長虹橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "長虹橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3049988408813,
+          30.5186332233731
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T08:45:06.079Z",
+  "updatedAt": "2026-12-11T08:45:48.778Z",
   "view": {
     "center": [
-      114.28713071691459,
-      30.5291612851328
+      114.30523601757818,
+      30.51848338917665
     ],
-    "zoom": 17.239881864757834
+    "zoom": 15.440493803787513
   }
 }
