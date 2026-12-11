@@ -6850,14 +6850,39 @@
           30.54870019829599
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-2f1bed6f-fd91-4cda-bf15-d9d992b6aa9a",
+      "properties": {
+        "kind": "place",
+        "name": "閱馬場",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "閱馬場"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30057471914063,
+          30.54310331298359
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T07:32:37.329Z",
+  "updatedAt": "2026-12-11T07:33:18.717Z",
   "view": {
     "center": [
-      114.29430619011828,
-      30.54856617232086
+      114.30016129817204,
+      30.544950344260457
     ],
-    "zoom": 16.622868849517722
+    "zoom": 15.731953916956304
   }
 }
