@@ -8663,14 +8663,39 @@
           30.520777237867094
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-2e67fbd3-bdd2-4ef4-93ec-938007e2151b",
+      "properties": {
+        "kind": "station",
+        "name": "新河車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "新河車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.31296455013052,
+          30.575557516290658
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T08:48:58.630Z",
+  "updatedAt": "2026-12-11T08:50:30.754Z",
   "view": {
     "center": [
-      114.30004046853662,
-      30.52055817854489
+      114.3149004788022,
+      30.575581158210213
     ],
-    "zoom": 16.133515893618043
+    "zoom": 15.644162937718663
   }
 }
