@@ -7125,14 +7125,39 @@
           30.559448862747757
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-46a1ab06-f60f-4451-8a1c-4bd3a2965c6f",
+      "properties": {
+        "kind": "place",
+        "name": "青石橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "青石橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.29382752900364,
+          30.55437627434
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T07:40:12.944Z",
+  "updatedAt": "2026-12-11T07:40:50.727Z",
   "view": {
     "center": [
-      114.30525556645637,
-      30.560299899795936
+      114.2947341868155,
+      30.553782211630974
     ],
-    "zoom": 14.474593399427912
+    "zoom": 16.122569272330125
   }
 }
