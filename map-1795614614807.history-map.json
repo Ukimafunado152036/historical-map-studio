@@ -7288,14 +7288,39 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-f0a5fa80-dc03-45a3-a939-7ba94f1d00ba",
+      "properties": {
+        "kind": "place",
+        "name": "六渡橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "六渡橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27912115301095,
+          30.577611875213954
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T07:44:44.378Z",
+  "updatedAt": "2026-12-11T07:47:58.620Z",
   "view": {
     "center": [
-      114.29701795001756,
-      30.548955011138403
+      114.28026827930807,
+      30.577651259937582
     ],
-    "zoom": 15.964545509702392
+    "zoom": 16.122569272329763
   }
 }
