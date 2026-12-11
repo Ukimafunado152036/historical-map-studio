@@ -6021,8 +6021,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            114.29904771541908,
-            30.601514926926896
+            114.29912721002808,
+            30.60147559889144
           ],
           [
             114.30302780720996,
@@ -6030,14 +6030,77 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-46367cfb-ce19-4251-980b-c8edcbc140d9",
+      "properties": {
+        "kind": "tertiary",
+        "name": "五福路",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "五福路"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.29999026655429,
+            30.60293559459717
+          ],
+          [
+            114.30390075965727,
+            30.601239783503885
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-87e8923f-2b03-459d-b902-3c2d4522bdf6",
+      "properties": {
+        "kind": "tertiary",
+        "name": "",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.3007581220026,
+            30.60430536801914
+          ],
+          [
+            114.304918254288,
+            30.60257696657925
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T06:56:17.753Z",
+  "updatedAt": "2026-12-11T06:57:45.721Z",
   "view": {
     "center": [
-      114.29553864006027,
-      30.60032599240529
+      114.30481072138241,
+      30.602565397126043
     ],
-    "zoom": 15.32378036573481
+    "zoom": 19.48214222696489
   }
 }
