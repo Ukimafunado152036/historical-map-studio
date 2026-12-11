@@ -8335,14 +8335,39 @@
           30.56346938336941
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-f913cd4c-8136-4a7a-bb86-02e50ed6d474",
+      "properties": {
+        "kind": "station",
+        "name": "螃蟹岬車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "螃蟹岬車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.31393350022438,
+          30.552905304461007
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T08:38:17.716Z",
+  "updatedAt": "2026-12-11T08:41:20.237Z",
   "view": {
     "center": [
-      114.3143089587395,
-      30.56320466085782
+      114.31373285950417,
+      30.55312848326878
     ],
-    "zoom": 16.831708313536378
+    "zoom": 16.35991355348447
   }
 }
