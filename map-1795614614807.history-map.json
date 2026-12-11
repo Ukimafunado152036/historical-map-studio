@@ -7313,14 +7313,39 @@
           30.577611875213954
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-83cd3962-89ff-4a99-bf92-b9baa3a5fa72",
+      "properties": {
+        "kind": "place",
+        "name": "銅人像",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "銅人像"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.28011617542751,
+          30.574838481094517
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T07:47:58.620Z",
+  "updatedAt": "2026-12-11T07:48:59.769Z",
   "view": {
     "center": [
-      114.28026827930807,
-      30.577651259937582
+      114.28015893445354,
+      30.57490632998804
     ],
-    "zoom": 16.122569272329763
+    "zoom": 19.28466702591351
   }
 }
