@@ -8385,14 +8385,38 @@
           30.52801249952195
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-8f4aba99-6449-4801-9bb8-66fcc9f98776",
+      "properties": {
+        "kind": "station",
+        "name": "",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.29886493833504,
+          30.512166527021364
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T08:42:26.934Z",
+  "updatedAt": "2026-12-11T08:42:48.425Z",
   "view": {
     "center": [
-      114.30841925236439,
-      30.533750878968988
+      114.29920028719573,
+      30.513389572536937
     ],
-    "zoom": 14.729495876429835
+    "zoom": 15.940793380975082
   }
 }
