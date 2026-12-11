@@ -4377,8 +4377,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.24816646441082,
-          30.574586186464188
+          114.24685347330404,
+          30.57439448878513
         ]
       }
     },
@@ -4478,8 +4478,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            114.24816646441082,
-            30.574586186464188
+            114.24685475697811,
+            30.57439439220957
+          ],
+          [
+            114.24923498005938,
+            30.574753992648496
           ],
           [
             114.25117478893418,
@@ -7880,14 +7884,64 @@
           30.581743065455456
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-06ba9c4c-2093-400b-8fe2-e6d766bb0453",
+      "properties": {
+        "kind": "station",
+        "name": "居仁門車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "居仁門車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2566636287259,
+          30.57646770638611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-bda97bb8-bfb9-409f-8b78-832742b20610",
+      "properties": {
+        "kind": "station",
+        "name": "永清寺車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "永清寺車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.29886691481147,
+          30.60527163632625
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T08:28:13.948Z",
+  "updatedAt": "2026-12-11T08:31:21.181Z",
   "view": {
     "center": [
-      114.269135023849,
-      30.581835452058016
+      114.29823287984937,
+      30.605264057008398
     ],
-    "zoom": 15.999661901397412
+    "zoom": 16.2849280816862
   }
 }
