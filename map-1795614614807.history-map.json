@@ -9716,13 +9716,38 @@
           30.57499685552483
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-b9da84f9-370a-45ca-9157-d81ada491e64",
+      "properties": {
+        "kind": "place",
+        "name": "藥王廟",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "藥王廟"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2732894299453,
+          30.57285101132308
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T16:42:21.750Z",
+  "updatedAt": "2026-12-11T16:43:26.515Z",
   "view": {
     "center": [
-      114.27338769456503,
-      30.574020079291913
+      114.2737896857866,
+      30.57252797690569
     ],
     "zoom": 16.264254291800153
   }
