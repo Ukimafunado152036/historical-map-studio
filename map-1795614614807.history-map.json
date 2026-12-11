@@ -9591,14 +9591,39 @@
           30.55602969900852
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-afb65e37-05f5-445a-94f6-214aa212d027",
+      "properties": {
+        "kind": "station",
+        "name": "歸元寺車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "歸元寺車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2489774698443,
+          30.54779726729356
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T09:24:04.597Z",
+  "updatedAt": "2026-12-11T09:25:26.493Z",
   "view": {
     "center": [
-      114.27108463407615,
-      30.55515934018966
+      114.25032029285603,
+      30.547603119144966
     ],
-    "zoom": 14.753248005157308
+    "zoom": 16.130400299579428
   }
 }
