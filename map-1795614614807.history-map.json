@@ -8688,14 +8688,39 @@
           30.575557516290658
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-d9fbf431-ea05-4bb3-a007-46b7893254c2",
+      "properties": {
+        "kind": "station",
+        "name": "徐家棚車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "徐家棚車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.32381429320156,
+          30.59484390205199
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T08:50:30.754Z",
+  "updatedAt": "2026-12-11T08:51:56.616Z",
   "view": {
     "center": [
-      114.3149004788022,
-      30.575581158210213
+      114.32198834078474,
+      30.595166985024733
     ],
-    "zoom": 15.644162937718663
+    "zoom": 16.080841306075698
   }
 }
