@@ -5998,14 +5998,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-693b6b05-3568-4af5-b7da-40802b9ef060",
+      "properties": {
+        "kind": "tertiary",
+        "name": "四雜路",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "四雜路"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.29904771541908,
+            30.601514926926896
+          ],
+          [
+            114.30302780720996,
+            30.599836466332007
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T06:54:14.540Z",
+  "updatedAt": "2026-12-11T06:56:17.753Z",
   "view": {
     "center": [
-      114.3017316175999,
-      30.59868779890745
+      114.29553864006027,
+      30.60032599240529
     ],
-    "zoom": 17.32725520231579
+    "zoom": 15.32378036573481
   }
 }
