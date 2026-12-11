@@ -9666,14 +9666,39 @@
           30.57061812332624
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-b33024ea-bf5e-45d4-8821-b285178606b5",
+      "properties": {
+        "kind": "place",
+        "name": "多福橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "多福橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27100849773501,
+          30.574375558761176
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T16:33:41.156Z",
+  "updatedAt": "2026-12-11T16:37:43.119Z",
   "view": {
     "center": [
-      114.24840751778845,
-      30.5717360228804
+      114.27145604679731,
+      30.573631475995313
     ],
-    "zoom": 15.507193351459373
+    "zoom": 15.08807317894988
   }
 }
