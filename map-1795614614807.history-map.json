@@ -9929,14 +9929,89 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-53fdbd83-cc3d-4f18-b52d-74f9dfc6af54",
+      "properties": {
+        "kind": "place",
+        "name": "南紀門",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "南紀門"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.26934404396229,
+          30.54759292273873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-12da3ffc-bc4f-4cf4-924c-3502797b5f6e",
+      "properties": {
+        "kind": "place",
+        "name": "鳳山門",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "鳳山門"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.26494769161053,
+          30.549647266570446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-42ccbcd7-a0d8-4d0b-8ec3-ac6360ecc3ba",
+      "properties": {
+        "kind": "place",
+        "name": "朝宗門",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "朝宗門"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27358222541648,
+          30.54953523843166
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T16:50:12.824Z",
+  "updatedAt": "2026-12-11T16:51:03.209Z",
   "view": {
     "center": [
-      114.27226028176267,
-      30.54879911135994
+      114.27339629998039,
+      30.549352814248905
     ],
-    "zoom": 16.20436897532315
+    "zoom": 16.827575923443305
   }
 }
