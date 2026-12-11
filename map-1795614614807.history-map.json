@@ -7855,14 +7855,39 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-ab175420-35cc-4d3a-bf0e-a9393ae614cc",
+      "properties": {
+        "kind": "station",
+        "name": "由義門車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "由義門車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.26918868060125,
+          30.581743065455456
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T08:26:37.460Z",
+  "updatedAt": "2026-12-11T08:28:13.948Z",
   "view": {
     "center": [
-      114.28165091058031,
-      30.587922875956465
+      114.269135023849,
+      30.581835452058016
     ],
-    "zoom": 20
+    "zoom": 15.999661901397412
   }
 }
