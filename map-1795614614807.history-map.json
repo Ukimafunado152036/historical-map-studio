@@ -5898,14 +5898,49 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-4dd06a37-ee9f-40b6-9cbc-a6a2cc985461",
+      "properties": {
+        "kind": "tertiary",
+        "name": "",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.29584154251052,
+            30.59619181256079
+          ],
+          [
+            114.29791605673495,
+            30.595257108393767
+          ],
+          [
+            114.29993122334673,
+            30.594376207935383
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-10T16:17:12.107Z",
+  "updatedAt": "2026-12-11T06:52:48.990Z",
   "view": {
     "center": [
-      114.28750015037315,
-      30.59033421052044
+      114.29980113620832,
+      30.59438775205632
     ],
-    "zoom": 15.411571344972268
+    "zoom": 20
   }
 }
