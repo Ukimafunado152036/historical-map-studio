@@ -4111,7 +4111,7 @@
       "type": "Feature",
       "id": "map-d1572a59-75ec-4d95-9639-328ee9a2ee12",
       "properties": {
-        "kind": "city_gate",
+        "kind": "place",
         "name": "平湖門",
         "visible": true,
         "widthScale": 1,
@@ -4119,8 +4119,8 @@
         "tunnel": false,
         "notes": "",
         "tags": {
-          "historic": "city_gate",
-          "name": "平湖門"
+          "name": "平湖門",
+          "place": "locality"
         },
         "presetId": ""
       },
@@ -4136,7 +4136,7 @@
       "type": "Feature",
       "id": "map-18a037cb-50d3-4ebc-84e0-c7dd00f9ac45",
       "properties": {
-        "kind": "city_gate",
+        "kind": "place",
         "name": "文昌門",
         "visible": true,
         "widthScale": 1,
@@ -4144,8 +4144,8 @@
         "tunnel": false,
         "notes": "",
         "tags": {
-          "historic": "city_gate",
-          "name": "文昌門"
+          "name": "文昌門",
+          "place": "locality"
         },
         "presetId": ""
       },
@@ -4161,7 +4161,7 @@
       "type": "Feature",
       "id": "map-1f1b77e9-2ce3-430e-96d5-df43fbe5e807",
       "properties": {
-        "kind": "city_gate",
+        "kind": "place",
         "name": "望山門",
         "visible": true,
         "widthScale": 1,
@@ -4169,8 +4169,8 @@
         "tunnel": false,
         "notes": "",
         "tags": {
-          "historic": "city_gate",
-          "name": "望山門"
+          "name": "望山門",
+          "place": "locality"
         },
         "presetId": ""
       },
@@ -4186,7 +4186,7 @@
       "type": "Feature",
       "id": "map-f6c0499b-4757-4419-a3e4-a4a9da107196",
       "properties": {
-        "kind": "city_gate",
+        "kind": "place",
         "name": "保安門",
         "visible": true,
         "widthScale": 1,
@@ -4194,8 +4194,8 @@
         "tunnel": false,
         "notes": "",
         "tags": {
-          "historic": "city_gate",
-          "name": "保安門"
+          "name": "保安門",
+          "place": "locality"
         },
         "presetId": ""
       },
@@ -4211,16 +4211,16 @@
       "type": "Feature",
       "id": "map-4918ea0c-8b6c-4b5b-ba75-34f9901458e1",
       "properties": {
-        "kind": "city_gate",
-        "name": "中和門 (起義門)",
+        "kind": "place",
+        "name": "起義門",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "historic": "city_gate",
-          "name": "中和門 (起義門)"
+          "name": "起義門",
+          "place": "locality"
         },
         "presetId": ""
       },
@@ -4236,7 +4236,7 @@
       "type": "Feature",
       "id": "map-b7d1247b-ad97-44c5-9fa7-930350285613",
       "properties": {
-        "kind": "city_gate",
+        "kind": "place",
         "name": "通湘門",
         "visible": true,
         "widthScale": 1,
@@ -4244,8 +4244,8 @@
         "tunnel": false,
         "notes": "",
         "tags": {
-          "historic": "city_gate",
-          "name": "通湘門"
+          "name": "通湘門",
+          "place": "locality"
         },
         "presetId": ""
       },
@@ -4261,16 +4261,16 @@
       "type": "Feature",
       "id": "map-accc7ffb-7bcc-4bfa-b5d4-130b2cd62cf9",
       "properties": {
-        "kind": "city_gate",
-        "name": "賓陽門 (大東門)",
+        "kind": "place",
+        "name": "賓陽門",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "historic": "city_gate",
-          "name": "賓陽門 (大東門)"
+          "name": "賓陽門",
+          "place": "locality"
         },
         "presetId": ""
       },
@@ -4286,16 +4286,16 @@
       "type": "Feature",
       "id": "map-1f4f737a-6aba-4bed-a5db-5a3585338227",
       "properties": {
-        "kind": "city_gate",
-        "name": "忠孝門 (小東門)",
+        "kind": "place",
+        "name": "忠孝門",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "historic": "city_gate",
-          "name": "忠孝門 (小東門)"
+          "name": "忠孝門",
+          "place": "locality"
         },
         "presetId": ""
       },
@@ -4311,7 +4311,7 @@
       "type": "Feature",
       "id": "map-cf1b1eba-0ef4-4775-b4fd-082abdfc6819",
       "properties": {
-        "kind": "city_gate",
+        "kind": "place",
         "name": "武勝門",
         "visible": true,
         "widthScale": 1,
@@ -4319,8 +4319,8 @@
         "tunnel": false,
         "notes": "",
         "tags": {
-          "historic": "city_gate",
-          "name": "武勝門"
+          "name": "武勝門",
+          "place": "locality"
         },
         "presetId": ""
       },
@@ -4336,7 +4336,7 @@
       "type": "Feature",
       "id": "map-028ebbbf-c18d-4134-addb-18fd6796df1d",
       "properties": {
-        "kind": "city_gate",
+        "kind": "place",
         "name": "漢陽門",
         "visible": true,
         "widthScale": 1,
@@ -4344,8 +4344,8 @@
         "tunnel": false,
         "notes": "",
         "tags": {
-          "historic": "city_gate",
-          "name": "漢陽門"
+          "name": "漢陽門",
+          "place": "locality"
         },
         "presetId": ""
       },
@@ -7748,14 +7748,121 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-2fb8c45f-7182-4be7-a9cd-a9068d347e03",
+      "properties": {
+        "kind": "tertiary",
+        "name": "",
+        "visible": true,
+        "widthScale": 1.25,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary"
+        },
+        "cornerRadius": 10,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.2978959428014,
+            30.550922562275744
+          ],
+          [
+            114.29828485690348,
+            30.55261877629944
+          ],
+          [
+            114.29858795624142,
+            30.553090796633867
+          ],
+          [
+            114.29897200936773,
+            30.553771710215884
+          ],
+          [
+            114.29914144457007,
+            30.55424834688057
+          ],
+          [
+            114.29941254089346,
+            30.554880616396062
+          ],
+          [
+            114.29972881993865,
+            30.555561517421737
+          ],
+          [
+            114.29997732490261,
+            30.556164597197466
+          ],
+          [
+            114.30013364399412,
+            30.55685279403886
+          ],
+          [
+            114.30132330643846,
+            30.55970824621518
+          ],
+          [
+            114.30213836069947,
+            30.561345866175657
+          ],
+          [
+            114.30297039525578,
+            30.562983458498067
+          ],
+          [
+            114.30476802891371,
+            30.566045756116182
+          ],
+          [
+            114.30618585606584,
+            30.56826215448814
+          ],
+          [
+            114.30686035635989,
+            30.569127365778897
+          ],
+          [
+            114.30734214228613,
+            30.569625155078654
+          ],
+          [
+            114.3089443932459,
+            30.57143673911237
+          ],
+          [
+            114.30928436319368,
+            30.57186995288137
+          ],
+          [
+            114.30963793193973,
+            30.572560749213224
+          ],
+          [
+            114.30995070429282,
+            30.57309933277044
+          ],
+          [
+            114.31071223697785,
+            30.574071117273945
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T08:03:14.507Z",
+  "updatedAt": "2026-12-11T08:09:01.556Z",
   "view": {
     "center": [
-      114.27860275028786,
-      30.567182448013938
+      114.29702069993891,
+      30.569448303963668
     ],
-    "zoom": 16.932304800213263
+    "zoom": 13.573360199522217
   }
 }
