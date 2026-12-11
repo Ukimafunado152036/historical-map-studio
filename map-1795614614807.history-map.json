@@ -7516,7 +7516,7 @@
       "id": "map-c9ffb448-489f-4de9-aa0a-88230db0310a",
       "properties": {
         "kind": "place",
-        "name": "集家嘴",
+        "name": "集家咀",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
@@ -7524,7 +7524,7 @@
         "notes": "",
         "tags": {
           "place": "locality",
-          "name": "集家嘴"
+          "name": "集家咀"
         },
         "presetId": ""
       },
@@ -10054,14 +10054,89 @@
           30.558726917253836
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-113c2675-71dc-434c-908e-0cee33c25c19",
+      "properties": {
+        "kind": "place",
+        "name": "高公礄",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "高公礄"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27938898625268,
+          30.562576702825993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-cd6a2e38-6341-489b-b9f2-04915f8b32bd",
+      "properties": {
+        "kind": "place",
+        "name": "晴川閣",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "晴川閣"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.28025033847172,
+          30.558515299375728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-ff9397c9-5edd-40bb-b593-7d3d9ec22d21",
+      "properties": {
+        "kind": "place",
+        "name": "南岸咀",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "南岸咀"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.28053445667086,
+          30.567094641241013
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T16:52:38.101Z",
+  "updatedAt": "2026-12-11T16:54:16.243Z",
   "view": {
     "center": [
-      114.27928966632248,
-      30.558696127271617
+      114.27910959660676,
+      30.56884211494365
     ],
-    "zoom": 17.433224675715955
+    "zoom": 15.063304254167964
   }
 }
