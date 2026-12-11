@@ -8738,14 +8738,39 @@
           30.587329873445
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-857ccbbb-2cf7-4db4-aece-05c43c93fde5",
+      "properties": {
+        "kind": "station",
+        "name": "洋園車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "洋園車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3341563781795,
+          30.60713562820993
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T08:53:28.099Z",
+  "updatedAt": "2026-12-11T08:55:05.660Z",
   "view": {
     "center": [
-      114.3171820747832,
-      30.58751155655665
+      114.333505029442,
+      30.607057511513872
     ],
-    "zoom": 17.746375374825334
+    "zoom": 17.006872630332126
   }
 }
