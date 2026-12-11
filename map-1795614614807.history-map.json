@@ -7075,14 +7075,64 @@
           30.55515708888538
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-0cfd1b79-8530-4826-8931-8811a793d4e6",
+      "properties": {
+        "kind": "place",
+        "name": "沙湖嘴",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "沙湖嘴"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30624388223595,
+          30.56351781616435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-0c2d316a-6798-4f60-99f2-eaa9bc5028ad",
+      "properties": {
+        "kind": "place",
+        "name": "積玉橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "積玉橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30105522438816,
+          30.559448862747757
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T07:39:26.861Z",
+  "updatedAt": "2026-12-11T07:40:12.944Z",
   "view": {
     "center": [
-      114.29448814241118,
-      30.555416015028214
+      114.30525556645637,
+      30.560299899795936
     ],
-    "zoom": 15.650774512278174
+    "zoom": 14.474593399427912
   }
 }
