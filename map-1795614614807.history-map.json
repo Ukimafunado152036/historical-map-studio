@@ -8360,14 +8360,39 @@
           30.552905304461007
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-89a629c3-a8f2-4989-9c79-15c102ab7cc9",
+      "properties": {
+        "kind": "station",
+        "name": "通湘門車站",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "name": "通湘門車站"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30986008188268,
+          30.52801249952195
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T08:41:20.237Z",
+  "updatedAt": "2026-12-11T08:42:26.934Z",
   "view": {
     "center": [
-      114.31373285950417,
-      30.55312848326878
+      114.30841925236439,
+      30.533750878968988
     ],
-    "zoom": 16.35991355348447
+    "zoom": 14.729495876429835
   }
 }
