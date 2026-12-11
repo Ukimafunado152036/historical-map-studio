@@ -9616,14 +9616,64 @@
           30.54779726729356
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-fc872ff7-e085-4bdc-85d9-e316d1d3da79",
+      "properties": {
+        "kind": "place",
+        "name": "九如橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "九如橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27448021121018,
+          30.571108927806335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-f7299282-ad88-4fd5-bc73-664fb5b9c27f",
+      "properties": {
+        "kind": "place",
+        "name": "玉帶門",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "玉帶門"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.24581076480263,
+          30.57061812332624
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-11T09:25:26.493Z",
+  "updatedAt": "2026-12-11T16:33:41.156Z",
   "view": {
     "center": [
-      114.25032029285603,
-      30.547603119144966
+      114.24840751778845,
+      30.5717360228804
     ],
-    "zoom": 16.130400299579428
+    "zoom": 15.507193351459373
   }
 }
