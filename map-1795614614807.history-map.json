@@ -13605,14 +13605,39 @@
           30.539202371430022
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-ef6d8a5b-eaf4-46d8-b593-ba90d74ba0a2",
+      "properties": {
+        "kind": "place",
+        "name": "哈湖垸",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "哈湖垸"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.313318174105,
+          30.519824113017037
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T09:47:03.995Z",
+  "updatedAt": "2026-12-12T09:48:28.779Z",
   "view": {
     "center": [
-      114.30692454985683,
-      30.53947530549145
+      114.30924936049723,
+      30.52344443845452
     ],
-    "zoom": 16.159962191855854
+    "zoom": 14.680956702869297
   }
 }
