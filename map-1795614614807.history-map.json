@@ -13098,14 +13098,39 @@
           30.538086894923453
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-d07fb9ad-f130-4218-8e0d-62fcff1403ad",
+      "properties": {
+        "kind": "place",
+        "name": "麻陽口",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "麻陽口"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.31074919685557,
+          30.61105205781115
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T09:31:25.672Z",
+  "updatedAt": "2026-12-12T09:37:25.332Z",
   "view": {
     "center": [
-      114.29130953185336,
-      30.537905482300346
+      114.30859783115488,
+      30.61086993702385
     ],
-    "zoom": 16.164297238584783
+    "zoom": 15.868084437007779
   }
 }
