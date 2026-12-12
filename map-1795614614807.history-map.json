@@ -17993,14 +17993,42 @@
           30.54964535754806
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-511dae51-1b77-4aff-bc84-2833d19a6dce",
+      "properties": {
+        "kind": "subway_station",
+        "name": "中山公園",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#00897b",
+          "name": "中山公園"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.26560283202264,
+          30.588078986103355
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T16:39:08.607Z",
+  "updatedAt": "2026-12-12T16:39:58.702Z",
   "view": {
     "center": [
-      114.28064241593574,
-      30.58489709429915
+      114.26585720925459,
+      30.588181291169306
     ],
-    "zoom": 13.013127369668107
+    "zoom": 18.259879364511058
   }
 }
