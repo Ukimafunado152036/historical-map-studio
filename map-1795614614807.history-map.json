@@ -13530,14 +13530,64 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-01587b53-4df3-4277-858c-6219aa05a0f0",
+      "properties": {
+        "kind": "place",
+        "name": "金鳳咀",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "金鳳咀"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.31554968111845,
+          30.52918936639759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-fd4a8037-3f0f-499a-a0ba-15981693e681",
+      "properties": {
+        "kind": "place",
+        "name": "蓮溪寺",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "蓮溪寺"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3207561622861,
+          30.522578366123824
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T09:44:37.805Z",
+  "updatedAt": "2026-12-12T09:45:49.785Z",
   "view": {
     "center": [
-      114.3176548682826,
-      30.528196531114943
+      114.31804349890831,
+      30.525968534730268
     ],
-    "zoom": 14.343015935037993
+    "zoom": 14.948664687310616
   }
 }
