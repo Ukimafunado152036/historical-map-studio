@@ -11460,14 +11460,64 @@
           30.5371094157601
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-32d62dd1-02f6-4421-9d31-7bf715112608",
+      "properties": {
+        "kind": "place",
+        "name": "傅家坡",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "傅家坡"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3261081158467,
+          30.536304597022024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-cc2430e5-fa3e-492c-b5f5-c4fe3d133169",
+      "properties": {
+        "kind": "place",
+        "name": "小龜山",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "小龜山"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.32089572107498,
+          30.552117164266647
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T08:37:30.393Z",
+  "updatedAt": "2026-12-12T08:38:22.677Z",
   "view": {
     "center": [
-      114.33363503274495,
-      30.53608730914928
+      114.3212336606565,
+      30.5521014333211
     ],
-    "zoom": 14.636952208783974
+    "zoom": 16.232253494143798
   }
 }
