@@ -7918,7 +7918,7 @@
       "type": "Feature",
       "id": "map-2fb8c45f-7182-4be7-a9cd-a9068d347e03",
       "properties": {
-        "kind": "tertiary",
+        "kind": "primary",
         "name": "",
         "visible": true,
         "widthScale": 1.25,
@@ -7926,7 +7926,7 @@
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "primary"
         },
         "cornerRadius": 10,
         "presetId": ""
@@ -12798,12 +12798,12 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T09:11:57.770Z",
+  "updatedAt": "2026-12-12T09:12:58.138Z",
   "view": {
     "center": [
-      114.32997550977643,
-      30.53879801806991
+      114.29878482851154,
+      30.558175502072146
     ],
-    "zoom": 13.105272132255436
+    "zoom": 14.566719425394593
   }
 }
