@@ -3642,14 +3642,15 @@
       "id": "map-ab867a94-c845-4d6c-9f05-990123076c43",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "漢陽門街",
         "visible": true,
         "widthScale": 1.25,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "tertiary",
+          "name": "漢陽門街"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -10777,14 +10778,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-c851123c-9e25-48ca-820e-e7b43e95aec7",
+      "properties": {
+        "kind": "tertiary",
+        "name": "斗級營街",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "斗級營街"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.28841385660473,
+            30.54943884650811
+          ],
+          [
+            114.29377742022143,
+            30.548186449473704
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T08:18:20.589Z",
+  "updatedAt": "2026-12-12T08:19:23.391Z",
   "view": {
     "center": [
-      114.29208558925916,
-      30.549980559084702
+      114.29241967492817,
+      30.54964908095269
     ],
-    "zoom": 16.898180383909978
+    "zoom": 16.721606450043122
   }
 }
