@@ -14687,14 +14687,64 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-03dffa19-94b5-4a07-9e32-0ee613c89fcf",
+      "properties": {
+        "kind": "place",
+        "name": "牯牛洲",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "牯牛洲"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.25401616719603,
+          30.611471704846082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-3b62efc5-21c9-4484-aa06-ebc7782c4aca",
+      "properties": {
+        "kind": "place",
+        "name": "陽邏墩",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "陽邏墩"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2565252536009,
+          30.60274911344895
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T10:45:20.294Z",
+  "updatedAt": "2026-12-12T10:46:43.404Z",
   "view": {
     "center": [
-      114.25930072991719,
-      30.594048051278207
+      114.25720641377893,
+      30.606911658542074
     ],
-    "zoom": 13.442584546142509
+    "zoom": 14.333499478703983
   }
 }
