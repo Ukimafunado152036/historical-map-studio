@@ -17714,14 +17714,42 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-fe1d823c-acc2-4763-90c9-f815c3ca607f",
+      "properties": {
+        "kind": "subway_station",
+        "name": "三層樓",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#ec6969",
+          "name": "三層樓"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30936446133444,
+          30.57197603715899
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T16:31:53.167Z",
+  "updatedAt": "2026-12-12T16:32:35.253Z",
   "view": {
     "center": [
-      114.32462472733232,
-      30.57543767070645
+      114.30522824171862,
+      30.575498225224152
     ],
-    "zoom": 16.54270926478218
+    "zoom": 14.64458360328616
   }
 }
