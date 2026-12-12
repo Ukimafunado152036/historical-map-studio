@@ -8,9 +8,12 @@ const rows=[
  ['path','小径','道路','LineString',{highway:'path'},'#fa8072','#ffffff',2],
  ['cycleway','自行车道','道路','LineString',{highway:'cycleway'},'#0000ff','#ffffff',2],
  ['steps','台阶','道路','LineString',{highway:'steps'},'#fa8072','#ffffff',2],
- ['tram','有轨电车','交通','LineString',{railway:'tram'},'#ffffff','#777777',2],
- ['subway','地铁','交通','LineString',{railway:'subway'},'#ffffff','#777777',2],
- ['light_rail','轻轨','交通','LineString',{railway:'light_rail'},'#ffffff','#777777',2],
+ ['subway','地铁','交通','LineString',{railway:'subway'},'#1a73e8','#ffffff',3.5],
+ ['subway_station','地铁站','交通','Point',{railway:'station',station:'subway',subway:'yes'},'#1a73e8','#ffffff'],
+ ['light_rail','轻轨','交通','LineString',{railway:'light_rail'},'#00897b','#ffffff',3],
+ ['light_rail_station','轻轨站','交通','Point',{railway:'station',station:'light_rail',light_rail:'yes'},'#00897b','#ffffff'],
+ ['tram','有轨电车','交通','LineString',{railway:'tram'},'#d96b1f','#ffffff',2.5],
+ ['tram_stop','电车站','交通','Point',{railway:'tram_stop'},'#d96b1f','#ffffff'],
  ['ferry','轮渡航线','交通','LineString',{route:'ferry'},'#70a4ba','#70a4ba',2],
  ['ditch','沟渠','水系','LineString',{waterway:'ditch'},'#aad3df','#aad3df',2],
  ['drain','排水渠','水系','LineString',{waterway:'drain'},'#aad3df','#aad3df',3],
@@ -83,10 +86,20 @@ export function effectiveTags(feature){
 }
 export function kindFromTags(tags,type,fallback){
  if(type==='Polygon'&&tags.building&&tags.building!=='no')return 'building';
+ if(type==='Point'){
+  const isTransitStop=tags.railway==='station'||tags.public_transport==='station'||tags.public_transport==='platform';
+  if(tags.railway==='subway_entrance'||tags.station==='subway'||(tags.subway==='yes'&&isTransitStop))return 'subway_station';
+  if(tags.station==='light_rail'||(tags.light_rail==='yes'&&isTransitStop))return 'light_rail_station';
+  if(tags.railway==='tram_stop'||tags.station==='tram'||(tags.tram==='yes'&&isTransitStop))return 'tram_stop';
+  if(tags.railway==='station'||tags.railway==='halt'||(tags.public_transport==='station'&&tags.train==='yes'))return 'station';
+ }
  const candidates=Object.entries(LEGACY_TAGS).filter(([id,t])=>Object.keys(t).length&&Object.entries(t).every(([k,v])=>tags[k]===v)&&((EXTRA_KINDS[id]?.geometry||(['water','land','housing','industrial','park','forest','farmland','building'].includes(id)?'Polygon':['place','station'].includes(id)?'Point':'LineString'))===type));
  candidates.sort((a,b)=>Object.keys(b[1]).length-Object.keys(a[1]).length);
  if(candidates.length)return candidates[0][0];
- if(type==='Polygon'&&tags.building&&tags.building!=='no')return 'building';
+ if(type==='LineString'&&tags.railway){
+  if(tags.railway==='monorail')return 'light_rail';
+  if(['narrow_gauge','preserved','funicular','miniature'].includes(tags.railway))return 'rail';
+ }
  if(type==='Point'&&tags.place)return 'place';
  if(type==='LineString'&&tags.highway)return ['motorway','trunk','primary','secondary','tertiary'].includes(tags.highway.replace('_link',''))?tags.highway.replace('_link',''):'road';
  return fallback||({Point:'generic_point',LineString:'generic_line',Polygon:'generic_area'}[type]);

@@ -11,7 +11,7 @@ export const KINDS={
  residential:{name:'街巷',group:'道路',geometry:'LineString',fill:'#ffffff',stroke:'#b9b9b9',width:5},
  service:{name:'小路 / 院内道路',group:'道路',geometry:'LineString',fill:'#ffffff',stroke:'#b9b9b9',width:3},
  footway:{name:'步道',group:'道路',geometry:'LineString',fill:'#fa8072',stroke:'#ffffff',width:2},
- rail:{name:'铁路',group:'交通',geometry:'LineString',fill:'#ffffff',stroke:'#707070',width:3},
+ rail:{name:'铁路',group:'交通',geometry:'LineString',fill:'#ffffff',stroke:'#4b5560',width:3},
  river:{name:'河流',group:'水系',geometry:'LineString',fill:'#aad3df',stroke:'#aad3df',width:10},
  canal:{name:'运河 / 河浜',group:'水系',geometry:'LineString',fill:'#aad3df',stroke:'#aad3df',width:6},
  stream:{name:'溪流 / 水渠',group:'水系',geometry:'LineString',fill:'#aad3df',stroke:'#aad3df',width:3},
@@ -24,7 +24,7 @@ export const KINDS={
  farmland:{name:'农田',group:'区域',geometry:'Polygon',fill:'#eef0d5',stroke:'#c7c9ae'},
  building:{name:'建筑',group:'建筑',geometry:'Polygon',fill:'#d9d0c9',stroke:'#b9a99c'},
  place:{name:'地名',group:'标注',geometry:'Point',fill:'#333333',stroke:'#ffffff'},
- station:{name:'车站',group:'标注',geometry:'Point',fill:'#7981b0',stroke:'#ffffff'}
+ station:{name:'铁路车站',group:'交通',geometry:'Point',fill:'#0067b4',stroke:'#ffffff'}
 };
 Object.assign(KINDS,EXTRA_KINDS);
 KINDS.residential.name='居住道路';KINDS.service.name='服务道路';KINDS.canal.name='运河 / 人工水道';KINDS.stream.name='溪流';
