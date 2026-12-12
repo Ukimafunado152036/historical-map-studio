@@ -9320,12 +9320,11 @@
         "name": "",
         "visible": true,
         "widthScale": 3.25,
-        "bridge": true,
+        "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "railway": "rail",
-          "bridge": "yes"
+          "railway": "rail"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -17854,14 +17853,154 @@
           30.527453462253106
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-f6323dca-b0b7-406b-a0f8-fb5287c2a5d8",
+      "properties": {
+        "kind": "subway_station",
+        "name": "紫陽湖",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#ec6969",
+          "name": "紫陽湖"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30214252322469,
+          30.535455340775243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-f4fe0ef5-9d3f-4215-a3f4-86fa09d083de",
+      "properties": {
+        "kind": "subway_station",
+        "name": "長虹橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#ec6969",
+          "name": "長虹橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30401810214806,
+          30.516495614851053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-ecd8b5c7-e414-421b-841c-ec5e41bf3fc4",
+      "properties": {
+        "kind": "subway_station",
+        "name": "南岸咀",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#46dd71",
+          "name": "南岸咀"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27933711979767,
+          30.56468313368805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-2db3685d-c2d4-4b19-8c51-c396b6101881",
+      "properties": {
+        "kind": "subway_station",
+        "name": "晴川閣",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#46dd71",
+          "name": "晴川閣"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27887504326691,
+          30.557767718867623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-4cc1a18e-e2c8-4ba7-939a-641a677ad654",
+      "properties": {
+        "kind": "subway_station",
+        "name": "朝宗門",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#46dd71",
+          "name": "朝宗門"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27397606009856,
+          30.54964535754806
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T16:35:42.008Z",
+  "updatedAt": "2026-12-12T16:38:14.708Z",
   "view": {
     "center": [
-      114.30153085965605,
-      30.527343614620747
+      114.28838631706401,
+      30.529978852941028
     ],
-    "zoom": 17.23614899629239
+    "zoom": 16.077526079289907
   }
 }
