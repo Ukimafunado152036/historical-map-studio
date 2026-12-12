@@ -11771,14 +11771,15 @@
       "id": "map-bbb3b917-5215-4f53-8cfd-de6d50a131d4",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "正衛街",
         "visible": true,
         "widthScale": 1.25,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "tertiary",
+          "name": "正衛街"
         },
         "presetId": "",
         "cornerRadius": 300
@@ -11805,6 +11806,34 @@
           [
             114.301132040975,
             30.555329692561997
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-eea8a49f-3afa-4bcf-85dc-53db7dd2db40",
+      "properties": {
+        "kind": "tertiary",
+        "name": "游家巷",
+        "visible": true,
+        "widthScale": 1.25,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "游家巷"
+        },
+        "presetId": "",
+        "cornerRadius": 300
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.301132040975,
+            30.555329692561997
           ],
           [
             114.30081859169138,
@@ -11826,11 +11855,11 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T08:48:02.732Z",
+  "updatedAt": "2026-12-12T08:48:57.865Z",
   "view": {
     "center": [
-      114.301092020836,
-      30.555261374065694
+      114.30107777427997,
+      30.5552572846412
     ],
     "zoom": 17.175843014247796
   }
