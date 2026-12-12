@@ -10221,14 +10221,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-8b8c1e3d-08fa-47f7-bd88-0a7ab01bb560",
+      "properties": {
+        "kind": "tertiary",
+        "name": "巡道嶺",
+        "visible": true,
+        "widthScale": 1.25,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "巡道嶺"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.303287330579,
+            30.55017585282951
+          ],
+          [
+            114.30817804359259,
+            30.549353071981827
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T08:08:08.725Z",
+  "updatedAt": "2026-12-12T08:08:55.987Z",
   "view": {
     "center": [
-      114.30099237483091,
-      30.54968609739427
+      114.30440576199715,
+      30.55036505185187
     ],
-    "zoom": 14.817861189379421
+    "zoom": 15.72633431778835
   }
 }
