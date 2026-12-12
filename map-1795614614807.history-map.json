@@ -14737,14 +14737,39 @@
           30.60274911344895
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-39c229f0-9bdf-4215-8ab8-7ebf708a321a",
+      "properties": {
+        "kind": "place",
+        "name": "三眼橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "三眼橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2786832702268,
+          30.61034115162755
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T10:46:43.404Z",
+  "updatedAt": "2026-12-12T10:48:10.806Z",
   "view": {
     "center": [
-      114.25720641377893,
-      30.606911658542074
+      114.27065750351767,
+      30.607690610142427
     ],
-    "zoom": 14.333499478703983
+    "zoom": 13.87926291449953
   }
 }
