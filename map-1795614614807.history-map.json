@@ -10385,14 +10385,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-d2bed673-73a4-4a16-904a-ad7f28d0cb5f",
+      "properties": {
+        "kind": "tertiary",
+        "name": "橫街",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "橫街"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.29671721376309,
+            30.550230380644848
+          ],
+          [
+            114.2965677101273,
+            30.548274065000513
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T08:10:37.777Z",
+  "updatedAt": "2026-12-12T08:11:14.049Z",
   "view": {
     "center": [
-      114.29419515991754,
-      30.550058084724824
+      114.29668594097814,
+      30.548673249252815
     ],
-    "zoom": 16.09939147731464
+    "zoom": 16.419774049298546
   }
 }
