@@ -10885,14 +10885,15 @@
       "id": "map-0f8acc20-b72c-486f-b437-5c3e9d9aecb8",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "中營正街",
         "visible": true,
         "widthScale": 1.25,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "tertiary",
+          "name": "中營正街"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -10980,12 +10981,12 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T08:22:55.905Z",
+  "updatedAt": "2026-12-12T08:23:47.036Z",
   "view": {
     "center": [
-      114.29309961839408,
-      30.544895336747544
+      114.29622201849656,
+      30.544304300461434
     ],
-    "zoom": 15.277717352751623
+    "zoom": 16.034778293092398
   }
 }
