@@ -10810,14 +10810,179 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-69583dcf-682f-42a5-86ca-6ce5906ce873",
+      "properties": {
+        "kind": "tertiary",
+        "name": "",
+        "visible": true,
+        "widthScale": 1.25,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "maxspeed:hgv": "臬正街"
+        },
+        "cornerRadius": 300,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.28813717174029,
+            30.54546083334347
+          ],
+          [
+            114.28905025850844,
+            30.545603810372327
+          ],
+          [
+            114.2892116627342,
+            30.545607781953535
+          ],
+          [
+            114.28937306696224,
+            30.545587924045833
+          ],
+          [
+            114.28952755386382,
+            30.545556151386094
+          ],
+          [
+            114.28957597513295,
+            30.54555813717768
+          ],
+          [
+            114.28971201583676,
+            30.545589909836792
+          ],
+          [
+            114.29030459992583,
+            30.54572891509946
+          ],
+          [
+            114.29066055338728,
+            30.545789864123634
+          ],
+          [
+            114.29080271037378,
+            30.545789864123634
+          ],
+          [
+            114.29113396957945,
+            30.545767686961682
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-0f8acc20-b72c-486f-b437-5c3e9d9aecb8",
+      "properties": {
+        "kind": "tertiary",
+        "name": "",
+        "visible": true,
+        "widthScale": 1.25,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary"
+        },
+        "cornerRadius": 300,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.29606569008746,
+            30.545338299784383
+          ],
+          [
+            114.29877626672629,
+            30.54505705333284
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-3a04a0ab-a03a-485f-8973-d21825291d6a",
+      "properties": {
+        "kind": "tertiary",
+        "name": "",
+        "visible": true,
+        "widthScale": 1.25,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary"
+        },
+        "cornerRadius": 300,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.29335511344863,
+            30.545619546235926
+          ],
+          [
+            114.29606569008746,
+            30.545338299784383
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-b3d05383-1eaa-4188-bda6-e4db5d48f92c",
+      "properties": {
+        "kind": "tertiary",
+        "name": "",
+        "visible": true,
+        "widthScale": 1.25,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary"
+        },
+        "cornerRadius": 300,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.29113396957945,
+            30.545767686961682
+          ],
+          [
+            114.29208528229424,
+            30.545705524175148
+          ],
+          [
+            114.29335511344863,
+            30.545619546235926
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T08:19:23.391Z",
+  "updatedAt": "2026-12-12T08:21:54.163Z",
   "view": {
     "center": [
-      114.29241967492817,
-      30.54964908095269
+      114.29098425599398,
+      30.545754286447405
     ],
-    "zoom": 16.721606450043122
+    "zoom": 16.605310653670045
   }
 }
