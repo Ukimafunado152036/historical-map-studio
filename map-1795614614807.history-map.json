@@ -4469,7 +4469,7 @@
         "kind": "rail",
         "name": "",
         "visible": true,
-        "widthScale": 3.25,
+        "widthScale": 2.75,
         "bridge": false,
         "tunnel": false,
         "notes": "",
@@ -8091,7 +8091,7 @@
         "kind": "rail",
         "name": "",
         "visible": true,
-        "widthScale": 3.25,
+        "widthScale": 2.75,
         "bridge": false,
         "tunnel": false,
         "notes": "",
@@ -8595,7 +8595,7 @@
         "kind": "rail",
         "name": "",
         "visible": true,
-        "widthScale": 3.25,
+        "widthScale": 2.75,
         "bridge": false,
         "tunnel": false,
         "notes": "",
@@ -8732,7 +8732,7 @@
         "kind": "rail",
         "name": "",
         "visible": true,
-        "widthScale": 3.25,
+        "widthScale": 2.75,
         "bridge": false,
         "tunnel": false,
         "notes": "",
@@ -8972,13 +8972,12 @@
         "kind": "rail",
         "name": "",
         "visible": true,
-        "widthScale": 3.25,
-        "bridge": true,
+        "widthScale": 2.75,
+        "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "railway": "rail",
-          "bridge": "yes"
+          "railway": "rail"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -9064,7 +9063,7 @@
         "kind": "rail",
         "name": "",
         "visible": true,
-        "widthScale": 3.25,
+        "widthScale": 2.75,
         "bridge": false,
         "tunnel": false,
         "notes": "",
@@ -9260,7 +9259,7 @@
         "kind": "rail",
         "name": "",
         "visible": true,
-        "widthScale": 3.25,
+        "widthScale": 2.75,
         "bridge": false,
         "tunnel": false,
         "notes": "",
@@ -9451,7 +9450,7 @@
         "kind": "rail",
         "name": "",
         "visible": true,
-        "widthScale": 3.25,
+        "widthScale": 2.75,
         "bridge": false,
         "tunnel": false,
         "notes": "",
@@ -14227,7 +14226,7 @@
         "kind": "rail",
         "name": "",
         "visible": true,
-        "widthScale": 3.25,
+        "widthScale": 2.75,
         "bridge": false,
         "tunnel": false,
         "notes": "",
@@ -18559,12 +18558,12 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T17:26:10.408Z",
+  "updatedAt": "2026-12-12T17:27:40.633Z",
   "view": {
     "center": [
-      114.32350658064456,
-      30.272380740831096
+      114.31282463271168,
+      30.615880729838395
     ],
-    "zoom": 14.824899513548749
+    "zoom": 13.561055438277712
   }
 }
