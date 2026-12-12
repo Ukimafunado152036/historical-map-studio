@@ -10816,7 +10816,7 @@
       "id": "map-69583dcf-682f-42a5-86ca-6ce5906ce873",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "臬正街",
         "visible": true,
         "widthScale": 1.25,
         "bridge": false,
@@ -10824,7 +10824,8 @@
         "notes": "",
         "tags": {
           "highway": "tertiary",
-          "maxspeed:hgv": "臬正街"
+          "maxspeed:hgv": "臬正街",
+          "name": "臬正街"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -10915,14 +10916,15 @@
       "id": "map-3a04a0ab-a03a-485f-8973-d21825291d6a",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "板壁街",
         "visible": true,
         "widthScale": 1.25,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "tertiary",
+          "name": "板壁街"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -10946,14 +10948,15 @@
       "id": "map-b3d05383-1eaa-4188-bda6-e4db5d48f92c",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "玉帶街",
         "visible": true,
         "widthScale": 1.25,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "tertiary",
+          "name": "玉帶街"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -10977,12 +10980,12 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T08:21:54.163Z",
+  "updatedAt": "2026-12-12T08:22:55.905Z",
   "view": {
     "center": [
-      114.29098425599398,
-      30.545754286447405
+      114.29309961839408,
+      30.544895336747544
     ],
-    "zoom": 16.605310653670045
+    "zoom": 15.277717352751623
   }
 }
