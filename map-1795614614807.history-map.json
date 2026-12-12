@@ -13048,14 +13048,39 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-8f3e6dbf-92a9-462a-99a2-da78ead3f32f",
+      "properties": {
+        "kind": "place",
+        "name": "梳妝臺",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "梳妝臺"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.29473473137176,
+          30.54403702042849
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T09:24:56.090Z",
+  "updatedAt": "2026-12-12T09:28:01.391Z",
   "view": {
     "center": [
-      114.28677096408501,
-      30.554258752354386
+      114.29456869516844,
+      30.544110181567916
     ],
-    "zoom": 12.273643361795978
+    "zoom": 17.4743323436557
   }
 }
