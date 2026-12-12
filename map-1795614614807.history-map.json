@@ -12805,11 +12805,12 @@
         "name": "",
         "visible": true,
         "widthScale": 1.25,
-        "bridge": false,
+        "bridge": true,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "motorway"
+          "highway": "motorway",
+          "bridge": "yes"
         },
         "cornerRadius": 300,
         "presetId": ""
@@ -13049,12 +13050,12 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T09:23:26.034Z",
+  "updatedAt": "2026-12-12T09:24:56.090Z",
   "view": {
     "center": [
-      114.18120262622836,
-      30.579904797746707
+      114.28677096408501,
+      30.554258752354386
     ],
-    "zoom": 13.904061038850681
+    "zoom": 12.273643361795978
   }
 }
