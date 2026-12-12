@@ -11215,14 +11215,46 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-5cbf148a-dba9-4f3d-a832-dfcdfc389164",
+      "properties": {
+        "kind": "tertiary",
+        "name": "方言學堂街",
+        "visible": true,
+        "widthScale": 1.25,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "highway": "tertiary",
+          "name": "方言學堂街"
+        },
+        "cornerRadius": 30,
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.30136893716474,
+            30.54338320496774
+          ],
+          [
+            114.3045962439428,
+            30.543036371530974
+          ]
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T08:30:53.993Z",
+  "updatedAt": "2026-12-12T08:33:38.783Z",
   "view": {
     "center": [
-      114.29996724316743,
-      30.546332381517743
+      114.30177188784978,
+      30.543666205512793
     ],
-    "zoom": 14.503098216563322
+    "zoom": 15.767070308651027
   }
 }
