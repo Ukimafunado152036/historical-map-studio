@@ -17502,14 +17502,42 @@
           30.574630715699726
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-ff62b4ca-eac0-4eb8-bd6d-e50e301b2f9e",
+      "properties": {
+        "kind": "subway_station",
+        "name": "曇華林",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#ec6969",
+          "name": "曇華林"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30424681411483,
+          30.554565926124894
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T16:28:34.396Z",
+  "updatedAt": "2026-12-12T16:29:06.063Z",
   "view": {
     "center": [
-      114.26952613070057,
-      30.572332068883554
+      114.29915305130294,
+      30.55806549074866
     ],
-    "zoom": 12.804095930005232
+    "zoom": 14.131689230923751
   }
 }
