@@ -12387,14 +12387,39 @@
           30.551202826702095
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-16f14a2e-a521-4eeb-a3d1-733fbe733058",
+      "properties": {
+        "kind": "ferry_terminal",
+        "name": "大堤口碼頭",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "amenity": "ferry_terminal",
+          "name": "大堤口碼頭"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.29366665269174,
+          30.558738099974022
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T09:00:55.964Z",
+  "updatedAt": "2026-12-12T09:01:47.919Z",
   "view": {
     "center": [
-      114.28864994952755,
-      30.55187449403239
+      114.29393994913471,
+      30.560777673337185
     ],
-    "zoom": 16.91908165109468
+    "zoom": 15.235989386497526
   }
 }
