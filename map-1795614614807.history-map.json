@@ -17114,14 +17114,182 @@
           30.581581495500387
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-23e93799-1b88-49f7-8066-0d48d6375288",
+      "properties": {
+        "kind": "subway_station",
+        "name": "交易街",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#d93025",
+          "name": "交易街"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.28927037561152,
+          30.588561235430518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-006f9039-4f15-417b-b0cd-b057f3956d2d",
+      "properties": {
+        "kind": "subway_station",
+        "name": "太古碼頭",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#44d0f3",
+          "name": "太古碼頭"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.29474815950113,
+          30.58415420918439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-31b7f0e0-926c-4e78-85c2-dd29e16e8078",
+      "properties": {
+        "kind": "subway_station",
+        "name": "後花樓",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#46dd71",
+          "name": "後花樓"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2862461365782,
+          30.583130366520223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-e2f3e218-1922-4161-badc-1f522d85f841",
+      "properties": {
+        "kind": "subway_station",
+        "name": "江漢関",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#44d0f3",
+          "name": "江漢関"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2917453448431,
+          30.578777924238693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-dc35f853-0151-431f-a0b8-963d409d3e62",
+      "properties": {
+        "kind": "subway_station",
+        "name": "六渡橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#d93025",
+          "name": "六渡橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27989227587648,
+          30.577943748444454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-82037a00-c477-4e05-a489-2d794efdc195",
+      "properties": {
+        "kind": "subway_station",
+        "name": "銅人像",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#46dd71",
+          "name": "銅人像"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.28037309366988,
+          30.574815749359786
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T16:15:43.637Z",
+  "updatedAt": "2026-12-12T16:19:44.536Z",
   "view": {
     "center": [
-      114.2755755962396,
-      30.579951536649972
+      114.28044885863721,
+      30.57501013765021
     ],
-    "zoom": 13.406831573294985
+    "zoom": 18.82381888714981
   }
 }
