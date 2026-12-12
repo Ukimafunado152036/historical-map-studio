@@ -15734,14 +15734,163 @@
           30.600636447602994
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-342bf439-3b61-4188-aac8-14970fe8b839",
+      "properties": {
+        "kind": "place",
+        "name": "取水樓",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "取水樓"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.26740586244472,
+          30.59603346057085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-fb201937-1df7-48d4-9589-88698fc1bb09",
+      "properties": {
+        "kind": "place",
+        "name": "鄂城墩",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "鄂城墩"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27416181117803,
+          30.600278274560836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-7542a537-8700-4067-bc99-9d0dfc6afdd4",
+      "properties": {
+        "kind": "place",
+        "name": "天門墩",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "天門墩"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27193872548679,
+          30.60644233600688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-c940733f-5acb-43b2-b46d-cdcf02e289e9",
+      "properties": {
+        "kind": "place",
+        "name": "馬場角",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "馬場角"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2633517916426,
+          30.609654104384802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-5cfee379-b74b-45a7-9bbe-2cbb4339d1d6",
+      "properties": {
+        "kind": "place",
+        "name": "竹葉山",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "竹葉山"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.28168049737707,
+          30.627718689982245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-c2a33941-920f-4737-abe9-4bbb7bfd7f5f",
+      "properties": {
+        "kind": "place",
+        "name": "",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.29972219231837,
+          30.62622962429431
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T11:38:13.336Z",
+  "updatedAt": "2026-12-12T11:40:52.007Z",
   "view": {
     "center": [
-      114.26556344658013,
-      30.60123101963653
+      114.29935107224549,
+      30.62432800887568
     ],
-    "zoom": 14.945549093271408
+    "zoom": 15.347111069933465
   }
 }
