@@ -10985,14 +10985,15 @@
       "id": "map-e1022235-cde3-4584-9567-a93ce7f0f8c6",
       "properties": {
         "kind": "tertiary",
-        "name": "",
+        "name": "花堤街",
         "visible": true,
         "widthScale": 1.25,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "highway": "tertiary"
+          "highway": "tertiary",
+          "name": "花堤街"
         },
         "cornerRadius": 30,
         "presetId": ""
@@ -11080,7 +11081,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T08:25:37.252Z",
+  "updatedAt": "2026-12-12T08:26:39.388Z",
   "view": {
     "center": [
       114.29203725541106,
