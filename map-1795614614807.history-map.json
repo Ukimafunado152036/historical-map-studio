@@ -17826,14 +17826,42 @@
           30.542240005621835
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-b0e6012d-63ac-4c54-95ba-bbbd3aafd99a",
+      "properties": {
+        "kind": "subway_station",
+        "name": "起義門",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#ec6969",
+          "name": "起義門"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30138511768041,
+          30.527453462253106
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T16:35:12.746Z",
+  "updatedAt": "2026-12-12T16:35:42.008Z",
   "view": {
     "center": [
-      114.30279389381894,
-      30.543018105315582
+      114.30153085965605,
+      30.527343614620747
     ],
-    "zoom": 16.158705483967786
+    "zoom": 17.23614899629239
   }
 }
