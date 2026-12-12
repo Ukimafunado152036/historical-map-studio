@@ -18612,14 +18612,42 @@
           30.53650518809762
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-3d3394b0-bea8-47f9-adc3-00f9f5aaea56",
+      "properties": {
+        "kind": "subway_station",
+        "name": "得勝橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#e67c00",
+          "name": "得勝橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2986425365782,
+          30.55326416024195
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T17:30:03.175Z",
+  "updatedAt": "2026-12-12T17:32:53.109Z",
   "view": {
     "center": [
-      114.29192244401997,
-      30.53680857507399
+      114.29844528142326,
+      30.553397627588524
     ],
-    "zoom": 16.60685739548836
+    "zoom": 16.606857395488426
   }
 }
