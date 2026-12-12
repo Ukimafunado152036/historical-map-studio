@@ -13073,14 +13073,39 @@
           30.54403702042849
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-3bbd910b-3a08-407d-9f9f-1c2a020fa65d",
+      "properties": {
+        "kind": "place",
+        "name": "都司湖",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "都司湖"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.29045744430573,
+          30.538086894923453
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T09:28:01.391Z",
+  "updatedAt": "2026-12-12T09:31:25.672Z",
   "view": {
     "center": [
-      114.29456869516844,
-      30.544110181567916
+      114.29130953185336,
+      30.537905482300346
     ],
-    "zoom": 17.4743323436557
+    "zoom": 16.164297238584783
   }
 }
