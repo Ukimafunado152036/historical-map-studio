@@ -15984,14 +15984,39 @@
           30.56999862234865
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-994a3980-4ea2-4daa-9858-274ff62dbe56",
+      "properties": {
+        "kind": "place",
+        "name": "亞單角",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "亞單角"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.28550037724875,
+          30.597264282115304
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T11:43:09.304Z",
+  "updatedAt": "2026-12-12T11:44:38.965Z",
   "view": {
     "center": [
-      114.26097647918778,
-      30.57121165667847
+      114.2835671836117,
+      30.59728521328286
     ],
-    "zoom": 14.963107289118934
+    "zoom": 15.819534183929193
   }
 }
