@@ -17480,7 +17480,7 @@
       "id": "map-b0639d2d-45ea-4ba0-9b9b-056223ab8a7e",
       "properties": {
         "kind": "subway_station",
-        "name": "",
+        "name": "多福橋",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
@@ -17490,7 +17490,8 @@
           "railway": "station",
           "station": "subway",
           "subway": "yes",
-          "colour": "#d93025"
+          "colour": "#d93025",
+          "name": "多福橋"
         },
         "presetId": ""
       },
@@ -17503,12 +17504,12 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T16:28:09.897Z",
+  "updatedAt": "2026-12-12T16:28:34.396Z",
   "view": {
     "center": [
-      114.27295056070454,
-      30.57417780079618
+      114.26952613070057,
+      30.572332068883554
     ],
-    "zoom": 16.554284240014095
+    "zoom": 12.804095930005232
   }
 }
