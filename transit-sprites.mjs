@@ -1,6 +1,6 @@
 // HiDPI Canvas sprites and color utilities for railway, subway, and station UI.
-// Renders crisp CR railway badges, Google Maps-inspired metro badges, and authentic
-// brush calligraphy station labels directly on 3x Canvas so strokes stay razor-sharp.
+// Renders atomic composite station sprites (badge + label in one unit) at 3x HiDPI
+// so icons never orphan or crash into neighboring station names, and brush strokes stay crisp.
 
 export const TRANSIT_LINE_KINDS = ['rail', 'subway', 'light_rail', 'tram'];
 export const TRANSIT_STATION_KINDS = ['station', 'subway_station', 'light_rail_station', 'tram_stop'];
@@ -45,36 +45,36 @@ const NAMED_COLORS = {
 export const MODERN_TRANSIT_FONT =
   '"PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif';
 
-// Bold expressive Chinese brush calligraphy presets (all Traditional + Simplified safe).
+// Refined cartographic calligraphy presets (Traditional + Simplified safe, proportional to map scale).
 export const STATION_FONT_STYLES = {
   bakudai: {
     label: '莫大毛笔 · 豪迈榜书（默认）',
     family: '"Bakudai", "Yuji Boku", "STXingkai", "华文行楷", "Xingkai SC", "DFKai-SB", "KaiTi", serif',
-    size: 22,
+    size: 16,
     weight: 400,
-    inkStroke: 0.35,
-    preload: ['22px "Bakudai"', '22px "Yuji Boku"'],
+    inkStroke: 0.22,
+    preload: ['16px "Bakudai"', '16px "Yuji Boku"'],
   },
   kouzan: {
     label: '衡山毛笔 · 飞白狂草',
     family: '"KouzanBrush", "Bakudai", "Yuji Boku", "STXingkai", "华文行楷", "Xingkai SC", serif',
-    size: 24,
+    size: 17.5,
     weight: 400,
-    inkStroke: 0.42,
-    preload: ['24px "KouzanBrush"', '24px "Bakudai"'],
+    inkStroke: 0.28,
+    preload: ['18px "KouzanBrush"', '18px "Bakudai"'],
   },
   yuji: {
     label: '墨韵毛笔 · 浓墨厚重',
     family: '"Yuji Boku", "Bakudai", "STXingkai", "华文行楷", "Xingkai SC", serif',
-    size: 21,
+    size: 15.5,
     weight: 400,
-    inkStroke: 0.25,
-    preload: ['21px "Yuji Boku"', '21px "Bakudai"'],
+    inkStroke: 0.16,
+    preload: ['16px "Yuji Boku"', '16px "Bakudai"'],
   },
   modern: {
     label: '标准现代黑体',
     family: MODERN_TRANSIT_FONT,
-    size: 18,
+    size: 14,
     weight: 700,
     inkStroke: 0,
     preload: [],
@@ -145,220 +145,179 @@ export function readableTextColor(hex) {
   return normalizeHexColor(hex) || '#0067b4';
 }
 
-export function stationIconId(kind, color) {
-  const c = (normalizeHexColor(color) || DEFAULT_TRANSIT_COLORS[kind] || '#0067b4').slice(1);
-  return `hm-stn-ico:${kind}:${c}`;
+// Quantize icon scale to 0.05 steps so texture atlas stays lean while slider feels smooth
+export function quantizeIconScale(scale) {
+  const n = Number.isFinite(+scale) ? Math.max(0.4, Math.min(3.0, +scale)) : 1;
+  return Math.round(n * 20) / 20;
 }
 
-export function stationLabelId(kind, color, text, fontStyleOrHandwritten = DEFAULT_STATION_FONT_STYLE) {
+// Deterministic icon geometry metrics shared by both Canvas renderer and MapLibre icon-offset!
+export function stationBadgeMetrics(kind, iconScale = 1) {
+  const sc = quantizeIconScale(iconScale);
+  const padTop = 3;
+  if (kind === 'station') {
+    const w = 21.0 * sc;
+    const h = 40.5 * (w / 100);
+    return { w, h, padTop, centerY: padTop + h / 2 };
+  }
+  if (kind === 'subway_station') {
+    const d = 18.0 * sc;
+    return { w: d, h: d, padTop, centerY: padTop + d / 2 };
+  }
+  if (kind === 'light_rail_station') {
+    const d = 16.0 * sc;
+    return { w: d, h: d, padTop, centerY: padTop + d / 2 };
+  }
+  const d = 13.0 * sc;
+  return { w: d, h: d, padTop, centerY: padTop + d / 2 };
+}
+
+export function stationSpriteId(kind, color, text, fontStyleOrHandwritten = DEFAULT_STATION_FONT_STYLE, iconScale = 1) {
   const c = (normalizeHexColor(color) || DEFAULT_TRANSIT_COLORS[kind] || '#0067b4').slice(1);
   const mode = kind === 'station' ? resolveStationFontStyle(fontStyleOrHandwritten) : 'tr';
-  return `hm-stn-lbl:${kind}:${mode}:${c}:${text}`;
+  const sc = quantizeIconScale(iconScale).toFixed(2);
+  return `hm-stn:${kind}:${mode}:${c}:${sc}:${text || ''}`;
 }
 
-function roundRectPath(ctx, x, y, w, h, r) {
-  const rad = Math.min(r, w / 2, h / 2);
+export function stationSpriteOffset(kind, iconScale = 1) {
+  const m = stationBadgeMetrics(kind, iconScale);
+  return [0, Number((-m.centerY).toFixed(2))];
+}
+
+// Backward-compatible aliases
+export const stationIconId = (kind, color) => stationSpriteId(kind, color, '', DEFAULT_STATION_FONT_STYLE, 1);
+export const stationLabelId = (kind, color, text, fontStyle = DEFAULT_STATION_FONT_STYLE) => stationSpriteId(kind, color, text, fontStyle, 1);
+
+function paintBadge(ctx, kind, cx, cy, color, sc) {
+  const col = normalizeHexColor(color) || DEFAULT_TRANSIT_COLORS[kind] || '#0067b4';
+
+  if (kind === 'station') {
+    // Option B: Pure transparent hollow CR centered on track — 0 box, 0 shadow, razor-thin 0.65px keyline
+    const path = getCRPath();
+    if (!path) return;
+    const logoW = 21.0 * sc;
+    const k = logoW / 100;
+    const logoH = 40.5 * k;
+    ctx.save();
+    ctx.translate(cx - logoW / 2, cy - logoH / 2);
+    ctx.scale(k, k);
+    ctx.lineJoin = 'round';
+    ctx.lineCap = 'round';
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.94)';
+    ctx.lineWidth = (1.35 * Math.max(0.75, Math.min(1.4, sc))) / k;
+    ctx.stroke(path);
+    ctx.fillStyle = col;
+    ctx.fill(path);
+    ctx.restore();
+    return;
+  }
+
+  if (kind === 'subway_station') {
+    const rOuter = 8.4 * sc;
+    const rRing = 7.1 * sc;
+    const rInner = 5.0 * sc;
+    ctx.beginPath();
+    ctx.arc(cx, cy, rOuter, 0, Math.PI * 2);
+    ctx.fillStyle = '#ffffff';
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, rRing, 0, Math.PI * 2);
+    ctx.fillStyle = col;
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, rInner, 0, Math.PI * 2);
+    ctx.fillStyle = '#ffffff';
+    ctx.fill();
+
+    ctx.strokeStyle = readableTextColor(col);
+    ctx.lineWidth = Math.max(1.2, 1.55 * sc);
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    ctx.beginPath();
+    ctx.moveTo(cx - 2.6 * sc, cy + 2.5 * sc);
+    ctx.lineTo(cx - 2.6 * sc, cy - 2.3 * sc);
+    ctx.lineTo(cx, cy + 0.55 * sc);
+    ctx.lineTo(cx + 2.6 * sc, cy - 2.3 * sc);
+    ctx.lineTo(cx + 2.6 * sc, cy + 2.5 * sc);
+    ctx.stroke();
+    return;
+  }
+
+  if (kind === 'light_rail_station') {
+    const ro = 7.6 * sc;
+    const ri = 6.2 * sc;
+    ctx.beginPath();
+    ctx.moveTo(cx, cy - ro);
+    ctx.lineTo(cx + ro, cy);
+    ctx.lineTo(cx, cy + ro);
+    ctx.lineTo(cx - ro, cy);
+    ctx.closePath();
+    ctx.fillStyle = '#ffffff';
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(cx, cy - ri);
+    ctx.lineTo(cx + ri, cy);
+    ctx.lineTo(cx, cy + ri);
+    ctx.lineTo(cx - ri, cy);
+    ctx.closePath();
+    ctx.fillStyle = col;
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, 2.5 * sc, 0, Math.PI * 2);
+    ctx.fillStyle = '#ffffff';
+    ctx.fill();
+    return;
+  }
+
+  // tram_stop
   ctx.beginPath();
-  ctx.moveTo(x + rad, y);
-  ctx.arcTo(x + w, y, x + w, y + h, rad);
-  ctx.arcTo(x + w, y + h, x, y + h, rad);
-  ctx.arcTo(x, y + h, x, y, rad);
-  ctx.arcTo(x, y, x + w, y, rad);
-  ctx.closePath();
-}
-
-// 1. Railway Station Badge (Option B): Pure transparent hollow CR emblem centered
-// directly on the railway track — zero box, zero shadow, razor-thin 0.8px white keyline
-// so the hollow interior of C and the C-R gap remain 100% open & see-through.
-function drawRailwayStationIcon(color) {
-  const pr = 3;
-  const logicalW = 36;
-  const logicalH = 18;
-  const c = document.createElement('canvas');
-  c.width = logicalW * pr;
-  c.height = logicalH * pr;
-  const ctx = c.getContext('2d');
-  ctx.scale(pr, pr);
-
-  const brand = normalizeHexColor(color) || DEFAULT_TRANSIT_COLORS.station;
-  const path = getCRPath();
-  if (!path) return { data: ctx.getImageData(0, 0, c.width, c.height), pixelRatio: pr };
-
-  const logoW = 30.0;
-  const scale = logoW / 100;
-  const logoH = 40.5 * scale;
-  const ox = (logicalW - logoW) / 2;
-  const oy = (logicalH - logoH) / 2;
-
-  ctx.save();
-  ctx.translate(ox, oy);
-  ctx.scale(scale, scale);
-  ctx.lineJoin = 'round';
-  ctx.lineCap = 'round';
-
-  // Razor-thin 0.82px white keyline only — keeps interior of C & gap between C/R open
-  ctx.strokeStyle = 'rgba(255, 255, 255, 0.94)';
-  ctx.lineWidth = 1.65 / scale;
-  ctx.stroke(path);
-
-  ctx.fillStyle = brand;
-  ctx.fill(path);
-  ctx.restore();
-
-  return { data: ctx.getImageData(0, 0, c.width, c.height), pixelRatio: pr };
-}
-
-// 2. Subway Station Badge: Crisp Google Maps-style circular white-core colored-ring
-// metro badge with bold matching-color "M" emblem — immediately distinct from CR railway pills!
-function drawSubwayStationIcon(color) {
-  const pr = 3;
-  const logical = 25;
-  const size = logical * pr;
-  const c = document.createElement('canvas');
-  c.width = size;
-  c.height = size;
-  const ctx = c.getContext('2d');
-  ctx.scale(pr, pr);
-
-  const col = normalizeHexColor(color) || DEFAULT_TRANSIT_COLORS.subway_station;
-  const cx = logical / 2;
-
-  ctx.save();
-  ctx.shadowColor = 'rgba(15, 23, 42, 0.30)';
-  ctx.shadowBlur = 2.6;
-  ctx.shadowOffsetY = 0.8;
-  ctx.beginPath();
-  ctx.arc(cx, cx, 10.4, 0, Math.PI * 2);
+  ctx.arc(cx, cy, 5.6 * sc, 0, Math.PI * 2);
   ctx.fillStyle = '#ffffff';
   ctx.fill();
-  ctx.restore();
-
   ctx.beginPath();
-  ctx.arc(cx, cx, 8.8, 0, Math.PI * 2);
+  ctx.arc(cx, cy, 4.2 * sc, 0, Math.PI * 2);
   ctx.fillStyle = col;
   ctx.fill();
-
   ctx.beginPath();
-  ctx.arc(cx, cx, 6.2, 0, Math.PI * 2);
+  ctx.arc(cx, cy, 1.8 * sc, 0, Math.PI * 2);
   ctx.fillStyle = '#ffffff';
   ctx.fill();
-
-  ctx.strokeStyle = readableTextColor(col);
-  ctx.lineWidth = 1.9;
-  ctx.lineCap = 'round';
-  ctx.lineJoin = 'round';
-  ctx.beginPath();
-  ctx.moveTo(9.0, 15.8);
-  ctx.lineTo(9.0, 9.4);
-  ctx.lineTo(cx, 13.2);
-  ctx.lineTo(16.0, 9.4);
-  ctx.lineTo(16.0, 15.8);
-  ctx.stroke();
-
-  return { data: ctx.getImageData(0, 0, size, size), pixelRatio: pr };
 }
 
-// 3. Light Rail Station Badge: Colored diamond badge + crisp white core
-function drawLightRailStationIcon(color) {
+// Renders ONE atomic composite sprite: badge centered at (logicalW/2, m.centerY) +
+// tight-halo calligraphy/transit label cleanly underneath (zero orphan CR overlap!).
+function drawStationCompositeSprite(kind, color, text, fontStyleKey, iconScale) {
   const pr = 3;
-  const logical = 22;
-  const size = logical * pr;
-  const c = document.createElement('canvas');
-  c.width = size;
-  c.height = size;
-  const ctx = c.getContext('2d');
-  ctx.scale(pr, pr);
+  const sc = quantizeIconScale(iconScale);
+  const m = stationBadgeMetrics(kind, sc);
+  const isRail = kind === 'station';
+  const cleanText = String(text || '').trim();
 
-  const col = normalizeHexColor(color) || DEFAULT_TRANSIT_COLORS.light_rail_station;
-  const cx = logical / 2;
-
-  ctx.save();
-  ctx.shadowColor = 'rgba(15, 23, 42, 0.28)';
-  ctx.shadowBlur = 2.2;
-  ctx.shadowOffsetY = 0.8;
-  ctx.beginPath();
-  ctx.moveTo(cx, 1.8);
-  ctx.lineTo(20.2, cx);
-  ctx.lineTo(cx, 20.2);
-  ctx.lineTo(1.8, cx);
-  ctx.closePath();
-  ctx.fillStyle = '#ffffff';
-  ctx.fill();
-  ctx.restore();
-
-  ctx.beginPath();
-  ctx.moveTo(cx, 3.4);
-  ctx.lineTo(18.6, cx);
-  ctx.lineTo(cx, 18.6);
-  ctx.lineTo(3.4, cx);
-  ctx.closePath();
-  ctx.fillStyle = col;
-  ctx.fill();
-
-  ctx.beginPath();
-  ctx.arc(cx, cx, 3.4, 0, Math.PI * 2);
-  ctx.fillStyle = '#ffffff';
-  ctx.fill();
-
-  return { data: ctx.getImageData(0, 0, size, size), pixelRatio: pr };
-}
-
-// 4. Tram Stop Badge: Compact warm colored double-ring stop dot
-function drawTramStopIcon(color) {
-  const pr = 3;
-  const logical = 18;
-  const size = logical * pr;
-  const c = document.createElement('canvas');
-  c.width = size;
-  c.height = size;
-  const ctx = c.getContext('2d');
-  ctx.scale(pr, pr);
-
-  const col = normalizeHexColor(color) || DEFAULT_TRANSIT_COLORS.tram_stop;
-  const cx = logical / 2;
-
-  ctx.save();
-  ctx.shadowColor = 'rgba(15, 23, 42, 0.25)';
-  ctx.shadowBlur = 2;
-  ctx.beginPath();
-  ctx.arc(cx, cx, 6.8, 0, Math.PI * 2);
-  ctx.fillStyle = '#ffffff';
-  ctx.fill();
-  ctx.restore();
-
-  ctx.beginPath();
-  ctx.arc(cx, cx, 5.2, 0, Math.PI * 2);
-  ctx.fillStyle = col;
-  ctx.fill();
-
-  ctx.beginPath();
-  ctx.arc(cx, cx, 2.3, 0, Math.PI * 2);
-  ctx.fillStyle = '#ffffff';
-  ctx.fill();
-
-  return { data: ctx.getImageData(0, 0, size, size), pixelRatio: pr };
-}
-
-// 5. Crisp 3x HiDPI Station Name Label Sprite
-// Heavy railway stations use bold expressive brush calligraphy with a tight, refined white halo;
-// Subway/light-rail/tram stations use crisp modern colored transit styling.
-function drawStationLabelSprite(kind, color, text, fontStyleKey) {
-  const pr = 3;
-  const isRailStation = kind === 'station';
-  const styleSpec = isRailStation ? STATION_FONT_STYLES[resolveStationFontStyle(fontStyleKey)] : null;
-  const fontSize = isRailStation ? styleSpec.size : kind === 'subway_station' ? 14.5 : 13;
-  const weight = isRailStation ? styleSpec.weight : 600;
-  const fontFamily = isRailStation ? styleSpec.family : MODERN_TRANSIT_FONT;
+  const styleSpec = isRail ? STATION_FONT_STYLES[resolveStationFontStyle(fontStyleKey)] : null;
+  const fontSize = isRail ? styleSpec.size : kind === 'subway_station' ? 12.5 : 11.5;
+  const weight = isRail ? styleSpec.weight : 600;
+  const fontFamily = isRail ? styleSpec.family : MODERN_TRANSIT_FONT;
   const font = `${weight} ${fontSize}px ${fontFamily}`;
 
-  const measureCanvas = document.createElement('canvas');
-  const mctx = measureCanvas.getContext('2d');
-  mctx.font = font;
-  const metrics = mctx.measureText(text);
-  const padX = isRailStation ? 10 : 7;
-  const padY = isRailStation ? 7 : 4;
-  const logicalW = Math.ceil(Math.max(24, metrics.width) + padX * 2);
-  const logicalH = Math.ceil(fontSize * 1.44 + padY * 2);
+  let textW = 0;
+  if (cleanText) {
+    const mc = document.createElement('canvas');
+    const mctx = mc.getContext('2d');
+    mctx.font = font;
+    textW = mctx.measureText(cleanText).width;
+  }
+
+  const padX = isRail ? 6 : 5;
+  const gap = cleanText ? (isRail ? 3.5 : 3.0) : 0;
+  const textBoxH = cleanText ? fontSize * 1.32 : 0;
+  const padBottom = cleanText ? 3.5 : m.padTop;
+
+  const logicalW = Math.ceil(Math.max(m.w + 6, textW) + padX * 2);
+  const logicalH = Math.ceil(m.padTop + m.h + gap + textBoxH + padBottom);
 
   const c = document.createElement('canvas');
   c.width = logicalW * pr;
@@ -366,45 +325,31 @@ function drawStationLabelSprite(kind, color, text, fontStyleKey) {
   const ctx = c.getContext('2d');
   ctx.scale(pr, pr);
 
-  const fillCol = readableTextColor(color);
-  const cy = logicalH / 2 + (isRailStation ? 0.5 : 0.4);
+  const cx = logicalW / 2;
+  paintBadge(ctx, kind, cx, m.centerY, color, sc);
 
-  ctx.font = font;
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  ctx.lineJoin = 'round';
-  ctx.miterLimit = 2;
+  if (cleanText) {
+    const fillCol = readableTextColor(color);
+    const ty = m.padTop + m.h + gap + textBoxH / 2 + (isRail ? 0.3 : 0.2);
 
-  if (isRailStation) {
-    // Tight, refined white halo so brush calligraphy stays crisp without bulky white outlines
-    ctx.save();
-    ctx.shadowColor = 'rgba(10, 32, 64, 0.14)';
-    ctx.shadowBlur = 1.4;
-    ctx.shadowOffsetY = 0.5;
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.96)';
-    ctx.lineWidth = 2.6;
-    ctx.strokeText(text, logicalW / 2, cy);
-    ctx.restore();
+    ctx.font = font;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.lineJoin = 'round';
+    ctx.miterLimit = 2;
+
+    // Ultra-refined thin crisp white edge (no bulky white balloons!)
+    ctx.strokeStyle = isRail ? 'rgba(255, 255, 255, 0.92)' : 'rgba(255, 255, 255, 0.94)';
+    ctx.lineWidth = isRail ? 1.8 : 1.6;
+    ctx.strokeText(cleanText, cx, ty);
 
     ctx.fillStyle = fillCol;
-    ctx.fillText(text, logicalW / 2, cy);
-    if (styleSpec.inkStroke > 0) {
+    ctx.fillText(cleanText, cx, ty);
+    if (isRail && styleSpec.inkStroke > 0) {
       ctx.strokeStyle = fillCol;
       ctx.lineWidth = styleSpec.inkStroke;
-      ctx.strokeText(text, logicalW / 2, cy);
+      ctx.strokeText(cleanText, cx, ty);
     }
-  } else {
-    ctx.save();
-    ctx.shadowColor = 'rgba(15, 23, 42, 0.12)';
-    ctx.shadowBlur = 1.1;
-    ctx.shadowOffsetY = 0.4;
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.96)';
-    ctx.lineWidth = 2.2;
-    ctx.strokeText(text, logicalW / 2, cy);
-    ctx.restore();
-
-    ctx.fillStyle = fillCol;
-    ctx.fillText(text, logicalW / 2, cy);
   }
 
   return { data: ctx.getImageData(0, 0, c.width, c.height), pixelRatio: pr };
@@ -414,28 +359,15 @@ export function ensureTransitSprite(map, id) {
   if (!map || !id || typeof id !== 'string') return false;
   if (map.hasImage(id)) return true;
 
-  if (id.startsWith('hm-stn-ico:')) {
-    const [, kind, hex] = id.split(':');
-    const color = '#' + (hex || '0067b4');
-    let rendered;
-    if (kind === 'station') rendered = drawRailwayStationIcon(color);
-    else if (kind === 'subway_station') rendered = drawSubwayStationIcon(color);
-    else if (kind === 'light_rail_station') rendered = drawLightRailStationIcon(color);
-    else if (kind === 'tram_stop') rendered = drawTramStopIcon(color);
-    else return false;
-    map.addImage(id, rendered.data, { pixelRatio: rendered.pixelRatio });
-    return true;
-  }
-
-  if (id.startsWith('hm-stn-lbl:')) {
+  if (id.startsWith('hm-stn:')) {
     const parts = id.split(':');
-    if (parts.length < 5) return false;
+    if (parts.length < 6) return false;
     const kind = parts[1];
     const mode = parts[2];
-    const color = '#' + parts[3];
-    const text = parts.slice(4).join(':');
-    if (!text) return false;
-    const rendered = drawStationLabelSprite(kind, color, text, mode);
+    const color = '#' + (parts[3] || '0067b4');
+    const sc = Number(parts[4]) || 1;
+    const text = parts.slice(5).join(':');
+    const rendered = drawStationCompositeSprite(kind, color, text, mode, sc);
     map.addImage(id, rendered.data, { pixelRatio: rendered.pixelRatio });
     return true;
   }
@@ -452,20 +384,16 @@ export function syncTransitSprites(map, features, { handwritten = true, stationF
     const kind = f.properties?.kind;
     if (!TRANSIT_STATION_KINDS.includes(kind)) continue;
     const color = f.properties.transitColor || resolveTransitColor(kind, f.properties.tags);
-    const ico = stationIconId(kind, color);
-    needed.add(ico);
-    ensureTransitSprite(map, ico);
+    const sc = f.properties.stationIconScale || 1;
     const name = String(f.properties.name || '').trim();
-    if (name) {
-      const lbl = stationLabelId(kind, color, name, fontKey);
-      needed.add(lbl);
-      if (forceRefreshLabels && map.hasImage(lbl)) map.removeImage(lbl);
-      ensureTransitSprite(map, lbl);
-    }
+    const id = f.properties.stationSprite || stationSpriteId(kind, color, name, fontKey, sc);
+    needed.add(id);
+    if (forceRefreshLabels && map.hasImage(id)) map.removeImage(id);
+    ensureTransitSprite(map, id);
   }
   if (typeof map.listImages === 'function') {
     for (const imgId of map.listImages()) {
-      if ((imgId.startsWith('hm-stn-lbl:') || imgId.startsWith('hm-stn-ico:')) && !needed.has(imgId)) {
+      if ((imgId.startsWith('hm-stn:') || imgId.startsWith('hm-stn-lbl:') || imgId.startsWith('hm-stn-ico:')) && !needed.has(imgId)) {
         try { map.removeImage(imgId); } catch {}
       }
     }

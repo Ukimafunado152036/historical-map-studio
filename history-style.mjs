@@ -2,7 +2,7 @@ import {effectiveTags} from './feature-catalog.mjs';
 import {KINDS} from './history-model.mjs';
 import {junctions,roundedFeature} from './corner-geometry.mjs';
 import {roadWidth,waterWidth,ROAD_KINDS,WATER_KINDS,namesFromZoom,cartoCameraLayer} from './osm-carto-rules.mjs';
-import {TRANSIT_STATION_KINDS,resolveTransitColor,readableTextColor,stationIconId,stationLabelId} from './transit-sprites.mjs';
+import {TRANSIT_STATION_KINDS,resolveTransitColor,readableTextColor,stationSpriteId,stationSpriteOffset,quantizeIconScale} from './transit-sprites.mjs';
 // Cartographic rules adapted from openstreetmap-carto (CC0), including zoom tables.
 // Rail, subway, and station rendering adopts Google Maps-inspired transit hierarchy & styling.
 export const OSM_REFERENCE='https://tile.openstreetmap.org/{z}/{x}/{y}.png';
@@ -78,13 +78,15 @@ export function historyStyle(){
   {id:'history-points',type:'circle',source:'history',minzoom:13,filter:['all',point,['!',transitStation],['!',['in',['get','kind'],['literal',['place','city','town','village','hamlet','suburb','neighbourhood']]]]],paint:{'circle-color':match('fill','#666666'),'circle-radius':3,'circle-stroke-color':'#ffffff','circle-stroke-width':1}},
   {id:'history-point-names',type:'symbol',source:'history',minzoom:5,filter:['all',point,['!',transitStation]],layout:{'text-field':namesFromZoom(Object.fromEntries(Object.entries(KINDS).filter(([k,v])=>v.geometry==='Point'&&!TRANSIT_STATION_KINDS.includes(k)).map(([k])=>[k,({city:5,town:10,village:12,hamlet:13,suburb:13,neighbourhood:15,place:11,bus_stop:16}[k]||16)]))),'text-font':font,'text-size':['step',['zoom'],['case',['==',['get','kind'],'city'],18,['==',['get','kind'],'town'],15,10],13,['case',['==',['get','kind'],'city'],20,['==',['get','kind'],'town'],17,11],15,13,17,14],'text-anchor':['case',['in',['get','kind'],['literal',['place','city','town','village','hamlet','suburb','neighbourhood']]],'center','top'],'text-offset':['case',['in',['get','kind'],['literal',['place','city','town','village','hamlet','suburb','neighbourhood']]],['literal',[0,0]],['literal',[0,.6]]],'text-padding':3,'symbol-sort-key':['match',['get','kind'],'city',0,'town',1,'place',2,'village',3,5]},paint:{'text-color':match('fill','#333333'),'text-halo-color':'#ffffff','text-halo-width':1}},
 
-  // === Subway / Light Rail / Tram Station Badges & Labels (distinct circular colored M badges + matching labels) ===
-  {id:'history-transit-station-icon',type:'symbol',source:'history',minzoom:11,filter:['all',point,nonRailStation],layout:{'icon-image':['get','stationIcon'],'icon-size':['interpolate',['linear'],['zoom'],11,['*',['coalesce',['get','stationIconScale'],1],.74],14,['*',['coalesce',['get','stationIconScale'],1],.92],17,['*',['coalesce',['get','stationIconScale'],1],1.08]],'icon-allow-overlap':true,'icon-ignore-placement':true,'symbol-sort-key':1}},
-  {id:'history-transit-station-label',type:'symbol',source:'history',minzoom:11.5,filter:['all',point,nonRailStation,['!=',['get','stationLabel'],'']],layout:{'icon-image':['get','stationLabel'],'icon-anchor':'top','icon-offset':['array','number',2,['coalesce',['get','stationLabelOffset'],['literal',[0,11]]]],'icon-size':['interpolate',['linear'],['zoom'],11.5,.78,14,.94,17,1.06],'icon-allow-overlap':false,'icon-padding':2,'symbol-sort-key':1}},
+  // === Subtle Track Nodes for Zoomed-Out Hidden Stations (unobtrusive tiny rail tick, never pokes behind hollow CR) ===
+  {id:'history-transit-station-dot',type:'circle',source:'history',minzoom:10.5,filter:['all',point,nonRailStation],paint:{'circle-color':'#ffffff','circle-radius':['interpolate',['linear'],['zoom'],10.5,2.0,14,2.6],'circle-stroke-color':['get','transitColor'],'circle-stroke-width':1.2,'circle-opacity':.85}},
+  {id:'history-rail-station-dot',type:'circle',source:'history',minzoom:9.5,filter:['all',point,['==',['get','kind'],'station']],paint:{'circle-color':'#ffffff','circle-radius':['interpolate',['linear'],['zoom'],9.5,1.8,14,2.2],'circle-stroke-color':'#4b5560','circle-stroke-width':1.0,'circle-opacity':.75}},
 
-  // === Heavy Railway Station Badges (Option B: Hollow Transparent CR centered on track) & Brush Calligraphy Labels ===
-  {id:'history-rail-station-icon',type:'symbol',source:'history',minzoom:9,filter:['all',point,['==',['get','kind'],'station']],layout:{'icon-image':['get','stationIcon'],'icon-size':['interpolate',['linear'],['zoom'],9,['*',['coalesce',['get','stationIconScale'],1],.76],12,['*',['coalesce',['get','stationIconScale'],1],.92],15,['*',['coalesce',['get','stationIconScale'],1],1.06],18,['*',['coalesce',['get','stationIconScale'],1],1.20]],'icon-allow-overlap':true,'icon-ignore-placement':true,'symbol-sort-key':0}},
-  {id:'history-rail-station-label',type:'symbol',source:'history',minzoom:9.5,filter:['all',point,['==',['get','kind'],'station'],['!=',['get','stationLabel'],'']],layout:{'icon-image':['get','stationLabel'],'icon-anchor':'top','icon-offset':['array','number',2,['coalesce',['get','stationLabelOffset'],['literal',[0,8.5]]]],'icon-size':['interpolate',['linear'],['zoom'],9.5,.76,12,.90,15,1.02,18,1.14],'icon-allow-overlap':false,'icon-padding':1,'symbol-sort-key':0}},
+  // === Atomic Composite Transit Station Sprites (badge + label move & collide as ONE unit, zero orphaned icons!) ===
+  {id:'history-transit-station',type:'symbol',source:'history',minzoom:11.5,filter:['all',point,nonRailStation],layout:{'icon-image':['get','stationSprite'],'icon-anchor':'top','icon-offset':['array','number',2,['coalesce',['get','stationSpriteOffset'],['literal',[0,-12]]]],'icon-size':['interpolate',['linear'],['zoom'],11.5,.74,14,.94,17,1.10],'icon-allow-overlap':false,'icon-ignore-placement':false,'icon-padding':3,'symbol-sort-key':1}},
+
+  // === Atomic Composite Railway Station Sprites (Option B: Hollow Transparent CR on track + refined calligraphy) ===
+  {id:'history-rail-station',type:'symbol',source:'history',minzoom:9.5,filter:['all',point,['==',['get','kind'],'station']],layout:{'icon-image':['get','stationSprite'],'icon-anchor':'top','icon-offset':['array','number',2,['coalesce',['get','stationSpriteOffset'],['literal',[0,-7.3]]]],'icon-size':['interpolate',['linear'],['zoom'],9.5,.62,12,.76,14.5,.96,17,1.14],'icon-allow-overlap':false,'icon-ignore-placement':false,'icon-padding':4,'symbol-sort-key':0}},
 
   {id:'history-selected-line',type:'line',source:'selection',filter:['!=',['geometry-type'],'Point'],paint:{'line-color':'#1463ce','line-width':3,'line-dasharray':[2,2]}},
   {id:'history-selected-point',type:'circle',source:'selection',filter:point,paint:{'circle-color':'#1463ce','circle-radius':['case',transitStation,17,9],'circle-opacity':.22,'circle-stroke-color':'#1463ce','circle-stroke-width':['case',transitStation,2,0]}},
@@ -118,8 +120,9 @@ export function displayFeatures(project,{handwritten=true,stationFontStyle,stati
    const transitTextColor=readableTextColor(transitColor);
    const isStation=f.geometry.type==='Point'&&TRANSIT_STATION_KINDS.includes(k);
    const name=String(f.properties.name||'').trim();
-   const stIconScale=isStation?Number(Math.max(.25,Math.min(4,(Number(f.properties.widthScale)||1)*globalIconScale)).toFixed(3)):1;
-   const stLabelOffset=isStation?[0,Number(((k==='station'?8.5:11)*stIconScale).toFixed(1))]:[0,0];
+   const stIconScale=isStation?quantizeIconScale((Number(f.properties.widthScale)||1)*globalIconScale):1;
+   const stSprite=isStation?stationSpriteId(k,transitColor,name,fontKey,stIconScale):'';
+   const stOffset=isStation?stationSpriteOffset(k,stIconScale):[0,0];
    return {
     ...roundedFeature(f,fixed),
     properties:{
@@ -129,7 +132,7 @@ export function displayFeatures(project,{handwritten=true,stationFontStyle,stati
      weight:(KINDS[k].width||1)*f.properties.widthScale,
      transitColor,
      transitTextColor,
-     ...(isStation?{stationIcon:stationIconId(k,transitColor),stationLabel:name?stationLabelId(k,transitColor,name,fontKey):'',stationIconScale:stIconScale,stationLabelOffset:stLabelOffset}:{}),
+     ...(isStation?{stationSprite:stSprite,stationSpriteOffset:stOffset,stationIconScale:stIconScale}:{}),
      order:f.geometry.type==='Polygon'?(k==='land'?0:k==='building'?30:10):(Number(tags.layer)||0)*100+(f.properties.bridge?30:f.properties.tunnel?-10:0)
     }
    };

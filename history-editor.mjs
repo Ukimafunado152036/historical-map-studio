@@ -38,7 +38,7 @@ export function mountHistoryEditor(workspace,{storeFactory}={}){
  let view={center,zoom:14};
  if(prefs.view&&coordinateOK(prefs.view.center)&&Number.isFinite(prefs.view.zoom))view=prefs.view;
  try{if(location.hash)view=parseLocation(location.hash);}catch{}
- const style=historyStyle(),pickLayers=style.layers.filter(l=>(l.source==='history'&&l.type!=='symbol')||/^history-(point-names|rail-station-|transit-station-)/.test(l.id)).map(l=>l.id);
+ const style=historyStyle(),pickLayers=style.layers.filter(l=>(l.source==='history'&&l.type!=='symbol')||/^history-(point-names|rail-station|transit-station)/.test(l.id)).map(l=>l.id);
  let map;try{map=new maplibregl.Map({container:'map',style,...view,minZoom:2,maxZoom:20,attributionControl:false,dragRotate:false,pitchWithRotate:false,localIdeographFontFamily:"'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif"});}catch{throw new Error('绘图需要 WebGL。当前浏览器未能启用图形加速，请使用支持 WebGL 的 Edge / Chrome 打开。');}
  window.__historyMap=map;map.touchZoomRotate.disableRotation();map.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');map.addControl(new maplibregl.ScaleControl({unit:'metric'}),'bottom-right');map.addControl(new maplibregl.AttributionControl({compact:false}),'bottom-right');
  document.body.insertAdjacentHTML('beforeend',`
