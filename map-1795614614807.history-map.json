@@ -11435,14 +11435,39 @@
           30.53088935191778
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-f1cfddfb-da6c-4c98-9558-356215a1d4c1",
+      "properties": {
+        "kind": "place",
+        "name": "洪山",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "洪山"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.33644998511755,
+          30.5371094157601
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T08:36:39.342Z",
+  "updatedAt": "2026-12-12T08:37:30.393Z",
   "view": {
     "center": [
-      114.34211632086976,
-      30.532320550916296
+      114.33363503274495,
+      30.53608730914928
     ],
-    "zoom": 15.679279329413552
+    "zoom": 14.636952208783974
   }
 }
