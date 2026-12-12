@@ -17084,14 +17084,39 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-30bd841e-729f-40ea-9892-6cbdc698839a",
+      "properties": {
+        "kind": "office",
+        "name": "武漢市政府",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "office": "yes",
+          "name": "武漢市政府"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27555877150337,
+          30.581581495500387
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T16:05:45.053Z",
+  "updatedAt": "2026-12-12T16:11:41.324Z",
   "view": {
     "center": [
-      114.29021227114481,
-      30.598420656648457
+      114.27568879606201,
+      30.581455564186598
     ],
-    "zoom": 16.506729674426683
+    "zoom": 15.40078134496647
   }
 }
