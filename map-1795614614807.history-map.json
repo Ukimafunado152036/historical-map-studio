@@ -13580,14 +13580,39 @@
           30.522578366123824
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-8d2cc74b-8d45-4cb1-baaf-61b01e98ab4e",
+      "properties": {
+        "kind": "place",
+        "name": "水營門",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "place": "locality",
+          "name": "水營門"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30892193827151,
+          30.539202371430022
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T09:45:49.785Z",
+  "updatedAt": "2026-12-12T09:47:03.995Z",
   "view": {
     "center": [
-      114.31804349890831,
-      30.525968534730268
+      114.30692454985683,
+      30.53947530549145
     ],
-    "zoom": 14.948664687310616
+    "zoom": 16.159962191855854
   }
 }
