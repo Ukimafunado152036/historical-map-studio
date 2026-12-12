@@ -12025,14 +12025,15 @@
       "id": "map-63c5981e-c4a5-4b33-97f1-1c286ee95cbb",
       "properties": {
         "kind": "place",
-        "name": "",
+        "name": "西廠口",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
         "tunnel": false,
         "notes": "",
         "tags": {
-          "place": "locality"
+          "place": "locality",
+          "name": "西廠口"
         },
         "presetId": ""
       },
@@ -12045,7 +12046,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T08:52:55.412Z",
+  "updatedAt": "2026-12-12T08:53:01.364Z",
   "view": {
     "center": [
       114.29927712335234,
