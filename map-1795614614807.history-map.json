@@ -9579,8 +9579,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.29374650813264,
-          30.548003351962265
+          114.29433224315301,
+          30.547921288961774
         ]
       }
     },
@@ -17742,14 +17742,98 @@
           30.57197603715899
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "map-30cabcd9-4cb0-4b94-9ab5-1095e1b5e271",
+      "properties": {
+        "kind": "subway_station",
+        "name": "積玉橋",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#00897b",
+          "name": "積玉橋"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3014570389725,
+          30.559325824803793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-51f8f6bf-b99e-4a26-85ff-faed401a2ab0",
+      "properties": {
+        "kind": "subway_station",
+        "name": "沙湖咀",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#ec6969",
+          "name": "沙湖咀"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.30648367799523,
+          30.562990376057925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map-d0c4266c-3ffc-43bf-828f-6ded3617e520",
+      "properties": {
+        "kind": "subway_station",
+        "name": "閱馬場",
+        "visible": true,
+        "widthScale": 1,
+        "bridge": false,
+        "tunnel": false,
+        "notes": "",
+        "tags": {
+          "railway": "station",
+          "station": "subway",
+          "subway": "yes",
+          "colour": "#ec6969",
+          "name": "閱馬場"
+        },
+        "presetId": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3021595547882,
+          30.542240005621835
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T16:32:35.253Z",
+  "updatedAt": "2026-12-12T16:35:12.746Z",
   "view": {
     "center": [
-      114.30522824171862,
-      30.575498225224152
+      114.30279389381894,
+      30.543018105315582
     ],
-    "zoom": 14.64458360328616
+    "zoom": 16.158705483967786
   }
 }
