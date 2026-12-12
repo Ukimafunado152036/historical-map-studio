@@ -16015,7 +16015,7 @@
       "id": "map-67252080-1ef6-4e87-bb72-fefae117b3a3",
       "properties": {
         "kind": "lake",
-        "name": "鸛子湖",
+        "name": "罐子湖",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
@@ -16024,7 +16024,7 @@
         "tags": {
           "natural": "water",
           "water": "lake",
-          "name": "鸛子湖"
+          "name": "罐子湖"
         },
         "cornerRadius": 10,
         "presetId": ""
@@ -16150,7 +16150,7 @@
       "id": "map-24589dc6-de62-43fb-9ae8-48685989f1bd",
       "properties": {
         "kind": "lake",
-        "name": "雀子湖",
+        "name": "",
         "visible": true,
         "widthScale": 1,
         "bridge": false,
@@ -16158,8 +16158,7 @@
         "notes": "",
         "tags": {
           "natural": "water",
-          "water": "lake",
-          "name": "雀子湖"
+          "water": "lake"
         },
         "cornerRadius": 10,
         "presetId": ""
@@ -16261,12 +16260,12 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T11:47:38.240Z",
+  "updatedAt": "2026-12-12T11:48:13.510Z",
   "view": {
     "center": [
-      114.27047543263711,
-      30.600245500452047
+      114.26925011051958,
+      30.599153143463255
     ],
-    "zoom": 13.653700537991808
+    "zoom": 14.393203282485096
   }
 }
